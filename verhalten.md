@@ -40,7 +40,8 @@ Was die Anzeigen und Befehle tun und warum gerade so. Die Botschaften dazu stehe
 
 ## Klima
 
-„Klima AUTO“ hat im Auto keinen Aus-Befehl. „Aus“ stellt das Gebläse deshalb kurz auf die Nachbarstufe und zurück, das schaltet die Automatik ab wie von Hand. Dieselbe Stufe noch einmal zu stellen wirkt nicht.
+- **Solltemperatur:** in halben Schritten wie am Drehregler. Ist Sync an, stellt der linke Regler beide Seiten; der rechte allein schaltet Sync aus.
+- „Klima AUTO“ hat im Auto keinen Aus-Befehl. „Aus“ stellt das Gebläse deshalb kurz auf die Nachbarstufe und zurück, das schaltet die Automatik ab wie von Hand. Dieselbe Stufe noch einmal zu stellen wirkt nicht.
 
 ## Ambientelicht
 

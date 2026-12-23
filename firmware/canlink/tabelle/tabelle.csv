@@ -72,8 +72,8 @@ standheizung_ein;1BA0031B;0;8;le;u;1;0;;i;;0;
 standheizung_laufzeit;1BA00311;0;8;le;u;1;0;min;i;;0;
 standheizung_restlaufzeit;1BA00311;8;8;le;u;1;0;min;s;duration;0;Standheizung Restlaufzeit;l
 standheizung_modus;1BA0031A;0;8;le;u;1;0;;i;;0;
-klima_solltemperatur_links;1BA0011B;0;8;le;u;0.1;10;°C;s;temperature;0;Klima Solltemperatur links
-klima_solltemperatur_rechts;1BA00121;0;8;le;u;0.1;10;°C;s;temperature;0;Klima Solltemperatur rechts
+klima_solltemperatur_links;1BA0011B;0;8;le;u;0.1;10;°C;i;;0;
+klima_solltemperatur_rechts;1BA00121;0;8;le;u;0.1;10;°C;i;;0;
 batterie_spannung;663;40;8;le;u;0.05;5;V;s;voltage;10;Batterie Spannung;l,e15
 innenraum_temperatur;6B0;16;16;le;u;0.1;-35;°C;s;temperature;30;Innenraum Temperatur;l,e3
 # --- Fahrerprofil, Gurte hinten, Alarm ---

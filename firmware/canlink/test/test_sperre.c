@@ -160,6 +160,11 @@ int main(int c, char **v)
     lage(false, 0, 0, 0); befehl("fahrer", "1"); pruefe("schlaeft: Fahrerprofil 1 (weckt)", true);
     befehl("fahrer", "5"); pruefe("Fahrerprofil 5", false);
     befehl("fahrer", "Fahrer 2"); pruefe("Fahrerprofil als Name", false);
+    lage(true, 1, 0, 0); befehl("klima", "links 21.5"); pruefe("Zuendung an: Solltemperatur links 21,5", !!strstr(s_antwort, "17330100#205B7300"));
+    befehl("klima", "rechts 24"); pruefe("Zuendung an: Solltemperatur rechts 24", !!strstr(s_antwort, "17330100#20618C00"));
+    lage(true, 1, 1, 50); befehl("klima", "links 22.0"); pruefe("faehrt: Solltemperatur links 22", true);
+    befehl("klima", "links 30"); pruefe("Solltemperatur 30 (zu hoch)", false);
+    lage(true, 0, 0, 0); befehl("klima", "links 21"); pruefe("Zuendung aus: Solltemperatur", false);
     A.nimmt_an = false; befehl("fahrer", "3"); s_raus = 0; pruefe("Auto nimmt Fahrerprofil 3 nicht an", false);
     befehl("bap", "D;1F;2;01"); pruefe("BAP 0D/1F bleibt gesperrt", false);
     g_cfg.senden = 0; befehl("fahrer", "2"); pruefe("Sendefreigabe aus: Fahrerprofil", false);

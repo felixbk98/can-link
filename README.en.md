@@ -46,13 +46,13 @@ The box only transmits while "Box Sendefreigabe" (transmit enable) is on. The co
 |---|---|---|---|
 | Central locking, lock/unlock | yes | yes, engine off | blocked |
 | Parking heater on/off, 10 to 60 min, heat/ventilate | yes | yes | available, not tested |
-| Air recirculation, A/C, AUTO, sync, fan 1 to 7, air distribution, windscreen heating, max defrost | - | yes | yes |
+| Target temperature left and right (16 to 29.5 °C), air recirculation, A/C, AUTO, sync, fan 1 to 7, air distribution, windscreen heating, max defrost | - | yes | yes |
 | Seat heating front, steering wheel heating (0 to 3) | - | yes | yes |
 | Ambient light: colour, mode, brightness, colour per driving mode, flash | yes, flash only while the car is awake | yes | yes |
 | Driver profile (changes seat, mirrors, climate, ambient light) | pointless, unlocking selects it again | yes, also with the engine running and in D | blocked while rolling |
 | Flash the indicators, honk and flash, 1 to 10 times | yes | blocked | blocked |
 
-**Not possible** (tested): moving windows, sunroof and blind, tailgate, single indicators, honking without flashing, setting the driving mode, rear window and mirror heating, target temperature, switching the car's own alarm (signed channel), child lock.
+**Not possible** (tested): moving windows, sunroof and blind, tailgate, single indicators, honking without flashing, setting the driving mode, rear window and mirror heating, switching the car's own alarm (signed channel), child lock.
 
 ## Safety
 

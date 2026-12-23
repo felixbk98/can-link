@@ -12,7 +12,7 @@
 // Befehle an das Auto (senden auf dem CAN-Bus, nur mit Freigabe, siehe bap.c):
 //   THEMA/befehl/senden      "1" oder "0": Sendefreigabe (bleibt gespeichert, Standard 0)
 //   THEMA/befehl/standheizung  "an" | "aus" | "laufzeit <10|20|30|40|50|60>" | "modus <1|2>" | "abfrage"
-//   THEMA/befehl/klima       "links 21.5" | "rechts 21.5" (16-29.5 Grad, Schritt 0.5; das Auto uebernimmt sie nicht) | "umluft an|aus" | "auto" |
+//   THEMA/befehl/klima       "links 21.5" | "rechts 21.5" (16-29.5 Grad, Schritt 0.5) | "umluft an|aus" | "auto" |
 //                            "auto aus" | "ac an|aus" | "sync an|aus" | "frontscheibe an|aus" | "max an|aus" | "luft gesicht+fuesse+scheibe" | "geblaese 1-7" | "sitz_fahrer 0-3" | "sitz_beifahrer 0-3" | "lenkrad 0-3"
 //   THEMA/befehl/ambiente    "farbe <werksfarbe>" (setzt Modus manuell) | "modus aus|manuell|automatisch" | "helligkeit 0-100"
 //                            | "aufblinken" | "je_fahrmodus an|aus" | "fahrmodusfarbe <modus> <farbe>", siehe ambiente.c

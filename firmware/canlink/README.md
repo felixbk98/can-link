@@ -84,7 +84,7 @@ $PY -m ziglang cc -std=c11 -D_GNU_SOURCE -O2 -o /tmp/test_tabelle test/test_tabe
 /tmp/test_tabelle tabelle/tabelle.csv <mitschnitt>  # Tabelle gegen einen Mitschnitt
 ```
 - `test/test_werte.c` spielt einen Mitschnitt durch Tabelle und BAP und zeigt Meldungen und Anmeldungen für Home Assistant, `test/test_verbrauch.c` und `test/test_melden.c` den Verbrauch (auch mit Funkloch), `test/test_unfall.c` den Unfall, auch in eine echte Fahrt eingesetzt. Bauen und Aufruf jeweils im Kopf der Datei.
-- `test/test_sperre.c` prüft an einem nachgestellten Auto die Sperren gegen Senden in der Fahrt, das Ablehnen unvollständiger Tabellen und die Wahl des Fahrerprofils.
+- `test/test_sperre.c` prüft an einem nachgestellten Auto die Sperren gegen Senden in der Fahrt, das Ablehnen unvollständiger Tabellen, die Wahl des Fahrerprofils und die Solltemperatur.
 - `test/vergleich.py` hält die Tabellenrechnung gegen cantools; über eine ganze Fahrt stimmen alle Intel-Signale der DBC überein.
 
 ## Aufspielen aus der Ferne

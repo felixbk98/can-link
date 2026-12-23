@@ -18,7 +18,7 @@ Aufrufe:
     canlink.py senden 0|1                   Sendefreigabe der Box (Standard 0)
     canlink.py sparen 0|1                   Sparbetrieb erlauben (0 gilt nur bis zur naechsten Fahrt)
     canlink.py standheizung an|aus|abfrage|"laufzeit 30"|"modus 1"
-    canlink.py klima "links 21.5"|"rechts 20"  Solltemperatur (16-29.5; das Auto uebernimmt sie nicht)
+    canlink.py klima "links 21.5"|"rechts 20"  Solltemperatur (16-29.5)
     canlink.py zentralverriegelung verriegeln|entriegeln|notentriegeln   Kachel: Auf-/Zuschliessen (Sendefreigabe noetig;
                                            entriegeln nur ohne aktiven Alarm, notentriegeln immer)
     canlink.py datenvolumen null           Zaehler des Datenvolumens auf 0

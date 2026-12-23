@@ -44,13 +44,13 @@ Gesendet wird nur mit eingeschalteter „Box Sendefreigabe“. Die Befehle der T
 |---|---|---|---|---|
 | Zentralverriegelung zu/auf | Kachel „Zentralverriegelung“, Knopf „Notentriegelung“ | ja | ja, Motor aus | gesperrt |
 | Standheizung an/aus, Laufzeit 10 bis 60 min, Heizen/Lüften | Schalter, zwei Auswahlen, „Standheizung Meldung“ | ja | ja | bedienbar, nicht erprobt |
-| Umluft, A/C, AUTO, Sync, Gebläse 1 bis 7, Luftverteilung, Frontscheibenheizung, Scheibe Max | Schalter, Zahl, Auswahl | - | ja | ja |
+| Solltemperatur links und rechts (16 bis 29,5 °C), Umluft, A/C, AUTO, Sync, Gebläse 1 bis 7, Luftverteilung, Frontscheibenheizung, Scheibe Max | Schalter, Zahl, Auswahl | - | ja | ja |
 | Sitzheizung Fahrer/Beifahrer, Lenkradheizung (0 bis 3) | Auswahlen | - | ja | ja |
 | Ambientelicht: Farbe, Modus, Helligkeit, Farbe je Fahrmodus, Aufblinken | Auswahlen, Zahl, Knopf, Schalter | ja, Aufblinken nur bei wachem Auto | ja | ja |
 | Fahrerprofil (stellt Sitz, Spiegel, Klima und Ambientelicht um) | Auswahl „Fahrerprofil“ | ohne Nutzen, das Aufschließen wählt neu | ja, auch bei laufendem Motor und auf D | gesperrt, solange es rollt |
 | Blinken, Hupen mit Blinken, je 1- bis 10-mal | Knöpfe „Signal …“, Zahlen „Signal … Anzahl“ | ja | gesperrt | gesperrt |
 
-**Nicht möglich** (geprüft): Fenster, Panoramadach und Rollo bewegen, Heckklappe, Blinker einzeln, Hupe ohne Blinken, Fahrmodus setzen, Heckscheiben- und Spiegelheizung, Solltemperatur, Alarmanlage des Autos schalten (signierter Kanal), Kindersicherung.
+**Nicht möglich** (geprüft): Fenster, Panoramadach und Rollo bewegen, Heckklappe, Blinker einzeln, Hupe ohne Blinken, Fahrmodus setzen, Heckscheiben- und Spiegelheizung, Alarmanlage des Autos schalten (signierter Kanal), Kindersicherung.
 
 ## Sicherheit
 

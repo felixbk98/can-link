@@ -410,6 +410,11 @@ static void fest_anmelden(void)
         // AUTO: Funktion 1D traegt die Geblaesestufe der Automatik, 0 = Automatik aus (Mitschnitt 20_tests)
         {"switch", "klima_auto", "Klima AUTO",
          "\"state_topic\":\"" THEMA "/wert/klima_auto_bap\",\"value_template\":\"{{ 'an' if value | int(0) else 'aus' }}\",\"state_on\":\"an\",\"state_off\":\"aus\",\"command_topic\":\"" THEMA "/befehl/klima\",\"payload_on\":\"auto\",\"payload_off\":\"auto aus\",\"icon\":\"mdi:fan-auto\"," "\"availability_mode\":\"all\",\"availability\":[" "{\"topic\":\"" THEMA "/online\",\"payload_available\":\"online\",\"payload_not_available\":\"offline\"}," "{\"topic\":\"" THEMA "/status\",\"value_template\":\"{{ 'an' if value_json.senden else 'aus' }}\",\"payload_available\":\"an\",\"payload_not_available\":\"aus\"}," V_ZUENDUNG "]"},
+        // Solltemperatur: links stellt bei eingeschaltetem Sync beide Seiten, rechts allein schaltet Sync aus (wie der Drehregler)
+        {"number", "klima_solltemperatur_links", "Klima Solltemperatur links",
+         "\"state_topic\":\"" THEMA "/wert/klima_solltemperatur_links\",\"value_template\":\"{{ value if 16 <= value | float(0) <= 29.5 else None }}\",\"command_topic\":\"" THEMA "/befehl/klima\",\"command_template\":\"links {{ value }}\",\"min\":16,\"max\":29.5,\"step\":0.5,\"mode\":\"slider\",\"device_class\":\"temperature\",\"unit_of_measurement\":\"°C\"," "\"availability_mode\":\"all\",\"availability\":[" V_ONLINE "," V_SENDEN "," V_ZUENDUNG "]"},
+        {"number", "klima_solltemperatur_rechts", "Klima Solltemperatur rechts",
+         "\"state_topic\":\"" THEMA "/wert/klima_solltemperatur_rechts\",\"value_template\":\"{{ value if 16 <= value | float(0) <= 29.5 else None }}\",\"command_topic\":\"" THEMA "/befehl/klima\",\"command_template\":\"rechts {{ value }}\",\"min\":16,\"max\":29.5,\"step\":0.5,\"mode\":\"slider\",\"device_class\":\"temperature\",\"unit_of_measurement\":\"°C\"," "\"availability_mode\":\"all\",\"availability\":[" V_ONLINE "," V_SENDEN "," V_ZUENDUNG "]"},
         {"number", "klima_geblaese_stufe", "Klima Gebläsestufe",
          "\"state_topic\":\"" THEMA "/wert/klima_geblaese_bap\",\"command_topic\":\"" THEMA "/befehl/klima\",\"command_template\":\"geblaese {{ value | int }}\",\"min\":0,\"max\":7,\"step\":1,\"mode\":\"slider\",\"icon\":\"mdi:fan\"," "\"availability_mode\":\"all\",\"availability\":[" "{\"topic\":\"" THEMA "/online\",\"payload_available\":\"online\",\"payload_not_available\":\"offline\"}," "{\"topic\":\"" THEMA "/status\",\"value_template\":\"{{ 'an' if value_json.senden else 'aus' }}\",\"payload_available\":\"an\",\"payload_not_available\":\"aus\"}," V_ZUENDUNG "]"},
         {"select", "sitzheizung_fahrer_stufe", "Sitzheizung Fahrer",
@@ -515,7 +520,9 @@ static void fest_anmelden(void)
                                          // Ja/Nein statt OK/Problem (Warnungen: ueber die Tabelle)
                                          {"binary_sensor", "unfall"},
                                          // ein Auswahlmenue statt Anzeige und Auswahl
-                                         {"sensor", "fahrer_profil"}, {"select", "fahrer_profil_auswahl"}};
+                                         {"sensor", "fahrer_profil"}, {"select", "fahrer_profil_auswahl"},
+                                         // ein Regler statt der Anzeige
+                                         {"sensor", "klima_solltemperatur_links"}, {"sensor", "klima_solltemperatur_rechts"}};
     for (unsigned i = 0; i < sizeof weg / sizeof *weg; i++) {
         char t[128];
         snprintf(t, sizeof t, "homeassistant/%s/" GERAET_ID "/%s/config", weg[i][0], weg[i][1]);
