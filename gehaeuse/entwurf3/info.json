@@ -1,0 +1,31 @@
+{
+ "aussen_mm": [
+  134.5,
+  72.8,
+  49.7
+ ],
+ "innen_mm": [
+  129.7,
+  68.0,
+  44.1
+ ],
+ "wasserdicht": [
+  true,
+  true,
+  true
+ ],
+ "koerper": [
+  1,
+  1
+ ],
+ "kollisionen_mm3": {},
+ "luft": {
+  "gps_ueber_lte_chip": 1.0,
+  "folie_ueber_klemme": 3.8,
+  "stecker_ueber_boden": 5.0,
+  "klappendom_ueber_jst": 0.9,
+  "luecke_lte_usbstick": 16.3,
+  "kabelloch_z": 36.8,
+  "buchsen_z": 37.6
+ }
+}

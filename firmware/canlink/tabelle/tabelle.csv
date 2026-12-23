@@ -1,0 +1,131 @@
+# CAN-LINK Starttabelle (Superb III). Format: siehe firmware/canlink/main/tabelle.h
+# name;kennung;startbit;laenge;folge;vorzeichen;faktor;versatz;einheit;art;klasse;abstand_s;titel
+# Regel fuer abstand_s (keine Ausnahmen je Einzelwert):
+#   Zustaende (Ja/Nein, Stufen, Texte wie Fahrstufe, Gang, Modus) 0 = sofort (Blinker: Hebel-Bit 23/24, nicht das Lampen-Bit 25/26)
+#   schnelle Fahrwerte (Tempo, Tempo Anzeige, Drehzahl, Ladedruck) 2 s; Stellwege (Fenster, Dach, Rollo) 2 s
+#   langsame Messwerte (Temperaturen, Klima Geblaese) 30 s; Batterie Spannung, Standheizung Leistung 10 s
+#   Zaehler und Fuellstaende (Kilometer, Tank, Oelstand, Standzeit) 60 s
+# --- aus opendbc vw_mqb.dbc (erzeugt von werkzeug/starttabelle.py) ---
+fahrt_tempo;0FD;32;16;le;u;0.01;0;km/h;s;speed;2;Fahrt Tempo;p0
+motor_drehzahl;107;24;12;le;u;3;0;U/min;s;;2;Motor Drehzahl;l
+motor_ladedruck;107;39;9;le;u;0.01;0;bar;s;pressure;2;Motor Ladedruck;l
+tank_reserve;30B;16;1;le;u;1;0;;b;;0;Tank Reserve
+blinker_warnblinker;366;20;1;le;u;1;0;;b;;0;Blinker Warnblinker
+blinker_links;366;23;1;le;u;1;0;;b;;0;Blinker links
+blinker_rechts;366;24;1;le;u;1;0;;b;;0;Blinker rechts
+hupe;3D4;29;1;le;u;1;0;;b;;0;Hupe am Lenkrad;k
+fahrt_fahrstufe;394;12;4;le;u;1;0;;s;;0;Fahrt Fahrstufe;t0=-/1=P/2=R/3=N/4=D/5=S/6=M/8=D,h
+fahrt_gang;394;24;4;le;u;1;0;;s;;0;Fahrt Gang;t0=-/10=-
+klima_an;3B5;7;1;le;u;1;0;;b;;0;Lüftung
+fahrt_bremse;3BE;28;1;le;u;1;0;;b;;0;Bremse getreten
+motor_laeuft;3BE;39;1;le;u;1;0;;b;running;0;Motor läuft
+zuendung_schluessel;3C0;16;1;le;u;1;0;;b;;0;Zündung Schlüssel erkannt
+zuendung_an;3C0;17;1;le;u;1;0;;b;power;0;Zündung an
+motor_oelstand;3C7;16;4;le;u;12.5;0;%;s;;60;Motor Ölstand;l,e1
+motor_kontrollleuchte;3C7;49;1;le;u;1;0;;b;;0;Motor Kontrollleuchte;m5
+licht_standlicht;3D5;14;1;le;u;1;0;;b;;0;Licht Standlicht
+licht_abblendlicht;3D5;15;1;le;u;1;0;;b;;0;Licht Abblendlicht
+licht_rueckfahrlicht;3D5;23;1;le;u;1;0;;b;;0;Licht Rückfahrlicht
+licht_bremslicht;3D6;11;1;le;u;1;0;;b;;0;Licht Bremslicht
+gurt_fahrer;520;40;2;le;u;1;0;;s;;0;Gurt Fahrer;t1=-/2=Nicht angelegt/3=Angelegt,z2
+gurt_beifahrer;520;42;2;le;u;1;0;;s;;0;Gurt Beifahrer;t1=-/2=Nicht angelegt/3=Angelegt,z2
+standheizung_led;521;3;1;le;u;1;0;;b;;0;Standheizung Kontrollleuchte;l
+standheizung_pumpe;521;4;1;le;u;1;0;;b;running;0;Standheizung Pumpe;l
+standheizung_fehlerstatus;521;37;3;le;u;1;0;;s;;0;Standheizung Fehlerstatus;l,t0=Kein Fehler
+standheizung_leistung;521;40;8;le;u;0.4;0;%;s;;10;Standheizung Leistung;l,p0
+standheizung_wassertemperatur;521;48;8;le;u;0.75;-40;°C;s;temperature;30;Standheizung Wassertemperatur;l,e1
+displays_nachtmodus;5F0;15;1;le;u;1;0;;b;;0;Displays im Nachtmodus;l
+motor_ansauglufttemperatur;640;8;8;le;u;0.75;-48;°C;s;temperature;30;Motor Ansauglufttemperatur;l,e2
+motor_oeltemperatur;640;16;8;le;u;1;-60;°C;s;temperature;30;Motor Öltemperatur;l,e2
+motor_kuehlmitteltemperatur;640;24;8;le;u;0.75;-48;°C;s;temperature;30;Motor Kühlmitteltemperatur;l,e2
+fahrt_kilometerstand;6B2;8;20;le;u;1;0;km;s;distance;60;Fahrt Kilometerstand;p0
+fahrt_standzeit;6B7;20;17;le;u;0.0166667;0;min;s;duration;60;Standzeit vor Fahrtbeginn;l,p0
+aussen_temperatur;6B7;56;8;le;u;0.5;-50;°C;s;temperature;30;Außen Temperatur;l
+tank_fuellstand;6B8;18;7;le;u;1;0;%;s;;60;Tank Füllstand
+tank_inhalt;6B8;26;14;le;u;0.01;0;L;s;;60;Tank Inhalt
+# --- aus eigenen Mitschnitten (von Hand ergaenzen) ---
+tuer_fahrer;583;24;1;le;u;1;0;;b;door;0;Tür Fahrer
+tuer_beifahrer;583;25;1;le;u;1;0;;b;door;0;Tür Beifahrer
+tuer_hinten_links;583;26;1;le;u;1;0;;b;door;0;Tür hinten links
+tuer_hinten_rechts;583;27;1;le;u;1;0;;b;door;0;Tür hinten rechts
+klappe_heckklappe;583;28;1;le;u;1;0;;b;door;0;Klappe Heckklappe
+klappe_motorhaube;65A;31;1;le;u;1;0;;b;opening;0;Klappe Motorhaube
+schloss_abgeschlossen;3D0;1;1;le;u;1;0;;s;;0;Auto abgeschlossen;t0=Nein/1=Ja
+tuer_innen_gesperrt;3D0;2;1;le;u;1;0;;b;;0;Tür von innen gesperrt
+schloss_aktion;593;54;2;le;u;1;0;;s;;0;Schloss letzte Aktion;t1=Verriegelt/2=Entriegelt,h
+schloss_ausloeser;593;48;6;le;u;1;0;;s;;0;Schloss letzter Auslöser;t4=Funk/5=Funk Klappe/6=Kessy Fahrer/7=Kessy Beifahrer/8=Kessy hinten L/9=Kessy hinten R/10=Kessy Klappe/15=Wiederverriegelt/18=Anfahren/19=Griff innen/21=App/27=Knopf innen/34=Taste Klappe,h
+fenster_fahrer;3D0;24;8;le;u;0.5155;0;%;s;;2;Fenster Fahrer Öffnung;p0
+fenster_beifahrer;3D1;24;8;le;u;0.5181;0;%;s;;2;Fenster Beifahrer Öffnung;p0
+fenster_hinten_links;3CE;24;8;le;u;0.5128;0;%;s;;2;Fenster hinten links Öffnung;p0
+fenster_hinten_rechts;3CF;24;8;le;u;0.5128;0;%;s;;2;Fenster hinten rechts Öffnung;p0
+schloss_kindersicherung_links;3CE;44;1;le;u;1;0;;b;;0;Schloss Kindersicherung links
+schloss_kindersicherung_rechts;3CF;44;1;le;u;1;0;;b;;0;Schloss Kindersicherung rechts
+dach_panoramadach_bus;5E0;8;8;le;u;1;0;;i;;2;
+dach_rollo;5E0;24;8;le;u;1;-128;%;s;;2;Dach Rollo Öffnung
+spiegel_heizung;3D0;15;1;le;u;1;0;;b;;0;Spiegel Heizung
+heizung_heckscheibe;588;1;1;le;u;1;0;;b;;0;Heizung Heckscheibe
+licht_nebelscheinwerfer;3D5;17;1;le;u;1;0;;b;;0;Licht Nebelscheinwerfer
+licht_nebelschlussleuchte;3D5;20;1;le;u;1;0;;b;;0;Licht Nebelschlussleuchte
+licht_fernlicht;3D5;33;1;le;u;1;0;;b;;0;Licht Fernlicht
+# BAP (gedachte Kennung 1BA0 + LSG + Funktion, siehe main/bap.c)
+standheizung_ein;1BA0031B;0;8;le;u;1;0;;i;;0;
+standheizung_laufzeit;1BA00311;0;8;le;u;1;0;min;i;;0;
+standheizung_restlaufzeit;1BA00311;8;8;le;u;1;0;min;s;duration;0;Standheizung Restlaufzeit;l
+standheizung_modus;1BA0031A;0;8;le;u;1;0;;i;;0;
+klima_solltemperatur_links;1BA0011B;0;8;le;u;0.1;10;°C;s;temperature;0;Klima Solltemperatur links
+klima_solltemperatur_rechts;1BA00121;0;8;le;u;0.1;10;°C;s;temperature;0;Klima Solltemperatur rechts
+batterie_spannung;663;40;8;le;u;0.05;5;V;s;voltage;10;Batterie Spannung;l,e15
+innenraum_temperatur;6B0;16;16;le;u;0.1;-35;°C;s;temperature;30;Innenraum Temperatur;l,e3
+# --- Fahrerprofil, Gurte hinten, Alarm ---
+fahrer_profil;16A9540A;12;4;le;u;1;0;;i;;0;
+gurt_hinten_links;520;44;2;le;u;1;0;;s;;0;Gurt hinten links;t1=-/2=Nicht angelegt/3=Angelegt,z2
+gurt_hinten_mitte;520;46;2;le;u;1;0;;s;;0;Gurt hinten Mitte;t1=-/2=Nicht angelegt/3=Angelegt,z2
+gurt_hinten_rechts;520;48;2;le;u;1;0;;s;;0;Gurt hinten rechts;t1=-/2=Nicht angelegt/3=Angelegt,z2
+# BAP Klima/Ambiente als Zustand fester Steuer-Entitaeten (werte.c), Formate am Auto getestet
+klima_umluft_bap;1BA00110;0;8;le;u;1;0;;i;;0;
+klima_ac_bap;1BA00112;0;1;le;u;1;0;;i;;0;
+klima_sync_bap;1BA00115;0;8;le;u;1;0;;i;;0;
+klima_auto_bap;1BA0011D;0;8;le;u;1;0;;i;;0;
+klima_geblaese_bap;1BA0011C;0;8;le;u;1;0;;i;;0;
+sitzheizung_fahrer;1BA0011F;0;8;le;u;1;0;;i;;0;
+sitzheizung_beifahrer;1BA00125;0;8;le;u;1;0;;i;;0;
+lenkradheizung_stufe;1BA00134;4;4;le;u;1;0;;i;;0;
+lenkradheizung;1BA00134;4;5;le;u;1;0;;i;;0;
+ambiente_modus;1BA00811;0;8;le;u;1;0;;i;;0;
+ambiente_farbe;1BA00820;0;24;le;u;1;0;;i;;0;
+ambiente_hell_tuer;1BA00818;0;8;le;u;1;0;;i;;0;
+ambiente_hell_front;1BA00819;0;8;le;u;1;0;;i;;0;
+fahrmodus;1BA01711;0;8;le;u;1;0;;s;;0;Fahrmodus;t1=Comfort/2=Normal/3=Sport/5=Eco/7=Individual
+klima_frontscheibe_bap;1BA0012D;0;8;le;u;1;0;;i;;0;
+klima_max_bap;1BA0012E;0;8;le;u;1;0;;i;;0;
+klima_luft_bap;1BA0011E;0;32;le;u;1;0;;i;;0;
+# --- Lenkung, Wischer, ACC, Spurhalteassistent (auswertung/funde.md) ---
+lenkung_winkel;3DA;43;13;le;u;0.1;0;°;s;;2;Lenkung Winkel;p0
+lenkung_richtung;3DA;42;1;le;u;1;0;;s;;2;Lenkung Richtung;t0=Links/1=Rechts
+wischer_hebel;3D4;16;5;le;u;1;0;;s;;0;Wischer Hebel;t0=Aus/1=Tippwischen/2=Intervall/4=Langsam/8=Schnell/16=Waschen
+wischer_regensensor_stufe;3D4;25;2;le;u;1;1;;s;;0;Wischer Regensensor Stufe
+wischer_laeuft;6A6;0;1;le;u;1;0;;b;running;0;Wischer läuft
+wischer_waschanlage;6A6;1;1;le;u;1;0;;b;;0;Wischer Waschanlage
+acc_status;30C;61;3;le;u;1;0;;s;;0;ACC Status;t0=Aus/1=Startet/2=Bereit/3=Aktiv/4=Übertreten/5=Schaltet ab/6=Fehler/7=Fehler,z0
+acc_wunschgeschwindigkeit;30C;12;10;le;u;0.32;0;km/h;s;speed;0;ACC Wunschgeschwindigkeit;p0,x1023
+acc_abstandsstufe;30C;37;3;le;u;1;0;;s;;0;ACC Abstandsstufe
+spurhalteassistent_an;397;36;1;le;u;1;0;;b;;0;Spurhalteassistent eingeschaltet
+spurhalteassistent_lenkt;397;62;1;le;u;1;0;;b;;0;Spurhalteassistent lenkt
+# --- Service, Tempolimit, Beschleunigung (auswertung/funde.md); 1BA012xx und 1BA021xx baut main/bap_lesen.c ---
+service_restkilometer;1BA01210;0;16;le;s;100;0;km;s;distance;60;Service Restkilometer;u32768
+service_resttage;1BA01211;0;16;le;s;1;0;d;s;duration;60;Service Resttage;u32768
+fahrt_tempolimit;1BA02110;0;8;le;u;1;0;km/h;s;speed;0;Fahrt Tempolimit;u0,z0
+fahrt_beschleunigung_laengs;101;24;10;le;u;0.03125;-16;m/s²;s;;2;Fahrt Beschleunigung längs;l,e3,z512,g5
+fahrt_beschleunigung_quer;101;16;8;le;u;0.0980665;-12.4544455;m/s²;s;;2;Fahrt Beschleunigung quer;l,e3,z127,g5
+# --- Warnungen. Lampen 30B leuchten bei Zuendung an zur Probe (m10); 65A und 3C7/13 noch nie ausgeloest gesehen ---
+warnung_abs;30B;0;1;le;u;1;0;;s;;0;Warnung ABS;t0=Nein/1=Ja,m10
+warnung_esp;30B;1;1;le;u;1;0;;s;;0;Warnung ESP;t0=Nein/1=Ja,m10
+warnung_bremse;30B;2;1;le;u;1;0;;s;;0;Warnung Bremse;t0=Nein/1=Ja,m10
+warnung_airbag;30B;3;1;le;u;1;0;;s;;0;Warnung Airbag;t0=Nein/1=Ja,m10
+warnung_lenkung;30B;5;1;le;u;1;0;;s;;0;Warnung Lenkung;t0=Nein/1=Ja,m10
+warnung_oeldruck;30B;22;1;le;u;1;0;;s;;0;Warnung Öldruck;t0=Nein/1=Ja,m10
+warnung_oelstand;3C7;13;1;le;u;1;0;;s;;0;Warnung Ölstand;t0=Nein/1=Ja,e1
+warnung_bremsbelag;65A;12;1;le;u;1;0;;s;;0;Warnung Bremsbelag;t0=Nein/1=Ja,e2
+warnung_bremsfluessigkeit;65A;13;1;le;u;1;0;;s;;0;Warnung Bremsflüssigkeit;t0=Nein/1=Ja,e2
+warnung_wischwasser;65A;15;1;le;u;1;0;;s;;0;Warnung Wischwasser;t0=Nein/1=Ja,e2
+warnung_kuehlmittel;65A;16;1;le;u;1;0;;s;;0;Warnung Kühlmittel;t0=Nein/1=Ja,e2

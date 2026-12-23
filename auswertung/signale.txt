@@ -1,0 +1,672 @@
+ACC_02.ACC_Abstandsindex	50+ Werte	min 0 max 972	erst 100 zuletzt 34 
+ACC_02.ACC_Akustik_02	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_02.ACC_Anzeige_Zeitluecke	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+ACC_02.ACC_Display_Prio	3 Werte	min 1 max 3	erst 3 zuletzt 3 
+ACC_02.ACC_Gesetzte_Zeitluecke	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+ACC_02.ACC_Optischer_Fahrerhinweis	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_02.ACC_Relevantes_Objekt	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_02.ACC_Status_Anzeige	4 Werte	min 1 max 4	erst 2 zuletzt 2 
+ACC_02.ACC_Status_Prim_Anz	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_02.ACC_Tachokranz	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+ACC_02.ACC_Texte_Primaeranz	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_02.ACC_Typ_Tachokranz	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_02.ACC_Typ_Tachokranz_unten	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_02.ACC_Warnung_Verkehrszeichen_1	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_02.ACC_Wunschgeschw_02	6 Werte	min 30.08 max 327.36	erst 327.36 zuletzt 32 Unit_KiloMeterPerHour
+ACC_02.ACC_Wunschgeschw_erreicht	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+ACC_04.ACC_Abstand_Abstandswarner	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_04.ACC_Charisma_FahrPr	4 Werte	min 1 max 5	erst 2 zuletzt 2 
+ACC_04.ACC_Charisma_Status	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+ACC_04.ACC_Status_Zusatzanz	2 Werte	min 0 max 2	erst 0 zuletzt 0 
+ACC_04.ACC_Tempolimit	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_04.ACC_Texte	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_04.ACC_Texte_Abstandswarner	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_04.ACC_Texte_Sekundaeranz	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_04.ACC_Texte_Zusatzanz	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_04.ACC_Texte_braking_guard	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_04.ACC_Warnhinweis	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_04.ACC_Zeitluecke_Abstandswarner	1 Werte	min 0 max 0	erst 0 zuletzt 0 Unit_Secon
+ACC_13.ACC_ADAPTIVE	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_13.ACC_ENG_Texte	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_13.ACC_Einheit_maxSetzgeschw	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+ACC_13.ACC_Kurvenassistent	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_13.ACC_RUV	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_13.ACC_Regelgeschw	1 Werte	min 327.36 max 327.36	erst 327.36 zuletzt 327.36 Unit_KiloMeterPerHour
+ACC_13.ACC_Tachokranz	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+ACC_13.ACC_Tempolimitassistent	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_13.ACC_Typ_Tachokranz_unten	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_13.ACC_maxRegelgeschw	1 Werte	min 0 max 0	erst 0 zuletzt 0 Unit_KiloMeterPerHour
+ACC_13.ACC_maxSetzgeschw	2 Werte	min 130 max 210	erst 210 zuletzt 210 
+ACC_13.ACC_minRegelgeschw	1 Werte	min 0 max 0	erst 0 zuletzt 0 Unit_KiloMeterPerHour
+ACC_15.AWV_Einstellung_System_FSG	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_15.AWV_Einstellung_Warnung_FSG	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_15.AWV_Status_Anzeige	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_15.AWV_Texte	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_15.AWV_Warnlevel	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ACC_15.AWV_Warnung	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Anzeige_Fussg	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Crash_Int	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Deaktiviert	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Deaktivierung_HV	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Diagnose	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_EDR_Trigger	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Erh_Auf_VB	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Front_Crash	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Gurtwarn_HBFS	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Gurtwarn_HFS	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Gurtwarn_VB	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Gurtwarn_VF	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+Airbag_01.AB_Heck_Crash	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Lampe	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Airbag_01.AB_MKB_Anforderung	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_MKB_gueltig	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Airbag_01.AB_PAO_Leuchte_Anf	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Airbag_01.AB_RGS_Anst	2 Werte	min 0 max 8	erst 0 zuletzt 0 
+Airbag_01.AB_Rollover_Crash	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_SB_Crash	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_SF_Crash	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Stellgliedtest	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Systemfehler	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_Texte_AKS	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.AB_VB_deaktiviert	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Airbag_01.AB_Versorgungsspannung	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_01.SC_Masterzeit	50+ Werte	min 0 max 5.04	erst 2.52 zuletzt 0.28 Unit_Secon
+Airbag_01.SC_Masterzeit_Offset	4 Werte	min 0 max 15.24	erst 0 zuletzt 5.08 Unit_Secon
+Airbag_02.AB_Belegung_VB	2 Werte	min 0 max 2	erst 2 zuletzt 2 
+Airbag_02.AB_Gurtschloss_BF	2 Werte	min 1 max 2	erst 2 zuletzt 2 
+Airbag_02.AB_Gurtschloss_FA	3 Werte	min 1 max 3	erst 2 zuletzt 2 
+Airbag_02.AB_Gurtschloss_Reihe2_BF	2 Werte	min 1 max 2	erst 2 zuletzt 2 
+Airbag_02.AB_Gurtschloss_Reihe2_FA	2 Werte	min 1 max 2	erst 2 zuletzt 2 
+Airbag_02.AB_Gurtschloss_Reihe2_MI	2 Werte	min 1 max 2	erst 2 zuletzt 2 
+Airbag_02.AB_Gurtschloss_Reihe3_BF	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Airbag_02.AB_Gurtschloss_Reihe3_FA	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Airbag_02.AB_Gurtschloss_Reihe3_MI	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_02.AB_Sitzpos_Sens_BF	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Airbag_02.AB_Sitzpos_Sens_FA	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Anhaenger_01.AAG_AVS_Fehler_02	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Anhaenger_01.AAG_AVS_Stati	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Anhaenger_01.AAG_Anhaenger_abgesteckt	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Anhaenger_01.AAG_Anhaenger_erkannt	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Anhaenger_01.AAG_Blinker_HL_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Anhaenger_01.AAG_Blinker_HR_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Anhaenger_01.AAG_Blinker_H_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Anhaenger_01.AAG_Bremsl_durch_ECD	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Anhaenger_01.AAG_Bremslicht_H_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Anhaenger_01.AAG_NSL_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Anhaenger_01.AAG_Schlusslicht_HL_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Anhaenger_01.AAG_Schlusslicht_HR_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM1_HSK_Taster	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+BCM_01.BCM1_Heckrollo_Taster	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM1_Kl_15_HW_erkannt	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+BCM_01.BCM1_Licht_Warn	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM1_Lichtwarn_Texte	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM1_MH_Schalter	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM1_MH_WIV_Schalter	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM1_Rueckfahrlicht_Schalter	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+BCM_01.BCM1_Valet_Parking_Taster	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM1_Warnblink_Taster	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+BCM_01.BCM2_EZS_gedrueckt	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM2_SST_gedrueckt	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM_Bremsbelag_Sensor	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM_Bremsfluessigkeit_Sensor	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM_Eco_Charisma_Taste	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+BCM_01.BCM_Eis_Offroad_Taste	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM_Hybrid_StartStopp_Taste	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+BCM_01.BCM_Kuehlmittel_Sensor	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM_Remotestart_Betrieb	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM_Thermomanagement	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM_Thermomanagement_Fehler	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM_Thermomanagement_gueltig	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.BCM_Waschwasser_Sensor	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.ZZH_Endlage_oben	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.ZZH_Endlage_unplausibel	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+BCM_01.ZZH_Endlage_unten	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Blinkmodi_02.Comfort_Signal_Left	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Blinkmodi_02.Comfort_Signal_Right	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Blinkmodi_02.Fast_Send_Rate_Active	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Blinkmodi_02.Hazard_Switch	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Blinkmodi_02.Left_Turn_Exterior_Bulb_1	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Blinkmodi_02.Left_Turn_Exterior_Bulb_2	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Blinkmodi_02.Right_Turn_Exterior_Bulb_1	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Blinkmodi_02.Right_Turn_Exterior_Bulb_2	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Diagnose_01.DGN_Verlernzaehler	1 Werte	min 94 max 94	erst 94 zuletzt 94 
+Diagnose_01.Kombi_02_alt	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Diagnose_01.Uhrzeit_01_alt	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Dimmung_01.DI_Display_Nachtdesign	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+Dimmung_01.DI_Fotosensor	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Dimmung_01.DI_KL_58xd	2 Werte	min 100 max 254	erst 100 zuletzt 100 
+Dimmung_01.DI_KL_58xs	2 Werte	min 0 max 100	erst 100 zuletzt 100 Unit_PerCent
+Dimmung_01.DI_KL_58xt	3 Werte	min 0 max 126	erst 100 zuletzt 100 Unit_PerCent
+ESP_02.ESP_Gierrate	50+ Werte	min 0 max 43.7	erst 0.16 zuletzt 0.24 Unit_DegreOfArcPerSecon
+ESP_02.ESP_Laengsbeschl	50+ Werte	min -4.40625 max 5.0625	erst 0 zuletzt 0 Unit_MeterPerSeconSquar
+ESP_02.ESP_Notbremsanzeige	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_02.ESP_PLA_Abbruch	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_02.ESP_QBit_Anf_Vert_Wank	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+ESP_02.ESP_QBit_Gierrate	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+ESP_02.ESP_QBit_Laengsbeschl	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+ESP_02.ESP_QBit_Querb	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+ESP_02.ESP_Querbeschleunigung	50+ Werte	min -0.46 max 0.49	erst 0.04 zuletzt 0.01 Unit_ForceOfGravi
+ESP_02.ESP_SpannungsAnf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_02.ESP_Status_ESP_PLA	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_02.ESP_Stillstandsflag	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_02.ESP_VZ_Gierrate	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+ESP_02.ESP_Verteil_Wankmom	2 Werte	min -1 max -0.2	erst -0.2 zuletzt -0.2 
+ESP_10.ESP_HL_Fahrtrichtung	4 Werte	min 0 max 3	erst 3 zuletzt 3 
+ESP_10.ESP_HR_Fahrtrichtung	4 Werte	min 0 max 3	erst 3 zuletzt 3 
+ESP_10.ESP_QBit_Wegimpuls_HL	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+ESP_10.ESP_QBit_Wegimpuls_HR	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+ESP_10.ESP_QBit_Wegimpuls_VL	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+ESP_10.ESP_QBit_Wegimpuls_VR	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+ESP_10.ESP_VL_Fahrtrichtung	1 Werte	min 3 max 3	erst 3 zuletzt 3 
+ESP_10.ESP_VR_Fahrtrichtung	1 Werte	min 3 max 3	erst 3 zuletzt 3 
+ESP_10.ESP_Wegimpuls_HL	50+ Werte	min 0 max 1021	erst 0 zuletzt 126 
+ESP_10.ESP_Wegimpuls_HR	50+ Werte	min 0 max 1021	erst 0 zuletzt 276 
+ESP_10.ESP_Wegimpuls_VL	50+ Werte	min 0 max 1021	erst 1 zuletzt 708 
+ESP_10.ESP_Wegimpuls_VR	50+ Werte	min 0 max 1021	erst 0 zuletzt 829 
+ESP_20.BR_QBit_Reifenumfang	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.BR_Reifenumfang	1 Werte	min 2050 max 2050	erst 2050 zuletzt 2050 Unit_MilliMeter
+ESP_20.BR_Systemart	1 Werte	min 3 max 3	erst 3 zuletzt 3 
+ESP_20.ESP_Charisma_FahrPr	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Charisma_Status	3 Werte	min 0 max 2	erst 1 zuletzt 2 
+ESP_20.ESP_Dachrelingsensor	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_SpannungsAnf_02	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Stoppverbot_Anz_01	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Stoppverbot_Anz_02	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Stoppverbot_Anz_03	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Stoppverbot_Anz_04	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Stoppverbot_Anz_05	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Stoppverbot_Anz_06	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Stoppverbot_Anz_07	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Stoppverbot_Anz_08	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Stoppverbot_Anz_Std	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Wiederstart_Anz_01	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Wiederstart_Anz_02	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Wiederstart_Anz_03	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Wiederstart_Anz_04	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.ESP_Zaehnezahl	1 Werte	min 43 max 43	erst 43 zuletzt 43 
+ESP_20.HDC_Charisma_FahrPr	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_20.HDC_Charisma_Status	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+ESP_21.ABS_Bremsung	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ASR_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ASR_Schalteingriff	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ASR_Tastung_passiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.BR_Eingriffsmoment	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.EBV_Eingriff	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.EDS_Eingriff	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESC_Reku_Freigabe	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESC_v_Signal_Qualifier_High_Low	3 Werte	min 0 max 2	erst 0 zuletzt 0 
+ESP_21.ESP_ASP	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESP_AWV3_Brems_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESP_Anhaltevorgang_ACC_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESP_Diagnose	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESP_Eingriff	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESP_Haltebestaetigung	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESP_MKB_Abbruch_Geschw	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESP_PLA_Bremseingriff	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESP_QBit_v_Signal	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESP_Systemstatus	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESP_Tastung_passiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESP_Vorsteuerung	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.ESP_v_Signal	50+ Werte	min 0 max 60.31	erst 0 zuletzt 0 Unit_KiloMeterPerHour
+ESP_21.MSR_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+ESP_21.OBD_QBit_Schlechtweg	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+ESP_21.OBD_Schlechtweg	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Einheiten_01.KBI_Einheit_Datum	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Einheiten_01.KBI_Einheit_Druck	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Einheiten_01.KBI_Einheit_Sprache	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Einheiten_01.KBI_Einheit_Streckenanz	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Einheiten_01.KBI_Einheit_Temp	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Einheiten_01.KBI_Einheit_Uhrzeit	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Einheiten_01.KBI_Einheit_Verbrauch	1 Werte	min 2 max 2	erst 2 zuletzt 2 
+Einheiten_01.KBI_Einheit_Volumen	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Einheiten_01.KBI_MFA_v_Einheit_02	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+GRA_ACC_01.GRA_Abbrechen	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+GRA_ACC_01.GRA_ButtonTypeInfo	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+GRA_ACC_01.GRA_Codierung	1 Werte	min 2 max 2	erst 2 zuletzt 2 
+GRA_ACC_01.GRA_Fehler	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+GRA_ACC_01.GRA_Hauptschalter	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+GRA_ACC_01.GRA_Limiter	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+GRA_ACC_01.GRA_Tip_Hoch	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+GRA_ACC_01.GRA_Tip_Runter	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+GRA_ACC_01.GRA_Tip_Setzen	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+GRA_ACC_01.GRA_Tip_Stufe_2	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+GRA_ACC_01.GRA_Tip_Wiederaufnahme	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+GRA_ACC_01.GRA_Typ468	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+GRA_ACC_01.GRA_Typ_Hauptschalter	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+GRA_ACC_01.GRA_Verstellung_Zeitluecke	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Gateway_73.EPB_Status	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Gateway_73.GE_Fahrstufe	8 Werte	min 0 max 10	erst 5 zuletzt 5 
+Gateway_73.UNKNOWN_1	2 Werte	min 0 max 2	erst 2 zuletzt 0 
+Gateway_73.UNKNOWN_2	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Klemmen_Status_01.ZAS_Kl_15	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+Klemmen_Status_01.ZAS_Kl_50	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Klemmen_Status_01.ZAS_Kl_S	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+Klemmen_Status_01.ZAS_Kl_X	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Klima_11.KL_AC_Schalter	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+Klima_11.KL_Anf_KL	11 Werte	min 0 max 28	erst 20 zuletzt 0 Unit_PerCent
+Klima_11.KL_Charisma_FahrPr	3 Werte	min 0 max 5	erst 2 zuletzt 0 
+Klima_11.KL_Charisma_Status	3 Werte	min 0 max 2	erst 1 zuletzt 0 
+Klima_11.KL_Comp_enable	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Klima_11.KL_Comp_rev_rq	1 Werte	min 12700 max 12700	erst 12700 zuletzt 12700 Unit_MinutInver
+Klima_11.KL_Drehz_Anh	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Klima_11.KL_Komp_Moment_alt	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Klima_11.KL_Last_Kompr	31 Werte	min 0 max 8.75	erst 4.5 zuletzt 0.5 Unit_NewtoMeter
+Klima_11.KL_Spannungs_Anf	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Klima_11.KL_StartStopp_Info	2 Werte	min 0 max 1	erst 0 zuletzt 1 
+Klima_11.KL_Thermomanagement	4 Werte	min 0 max 3	erst 1 zuletzt 3 
+Klima_11.KL_Vorwarn_Komp_ein	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+Klima_11.KL_Vorwarn_Zuheizer_ein	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Klima_11.KL_Zonen	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Klima_11.KL_Zustand	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+Klima_11.KL_el_Zuheizer_Stufe	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_ABS_Lampe	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Kombi_01.KBI_Airbag_Lampe	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Kombi_01.KBI_Anzeigefehler_LDW	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_Anzeigefehler_NV	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_Anzeigefehler_SWA	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_Anzeigestatus_ACC	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Kombi_01.KBI_Anzeigestatus_GRA	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_Anzeigestatus_LIM	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Kombi_01.KBI_BKL_Lampe	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Kombi_01.KBI_ESP_Lampe	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Kombi_01.KBI_Einheit_Tacho	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_Fehler_Anzeige_ACC	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_Handbremse	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_Konsistenz_ACC	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_Lenkung_Lampe	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Kombi_01.KBI_MFA_v_Einheit_01	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_NV_in_Anzeige	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_Oeldruck_Schalter	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_Oeldruckwarnung	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_PLA_in_Anzeige	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Kombi_01.KBI_SILA_gueltig	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Kombi_01.KBI_Tankwarnung	2 Werte	min 0 max 1	erst 0 zuletzt 1 
+Kombi_01.KBI_V_Digital	50+ Werte	min 0 max 63	erst 0 zuletzt 0 
+Kombi_01.KBI_Variante_USA	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Kombi_01.KBI_Vorglueh_System_Lampe	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_01.KBI_angez_Geschw	50+ Werte	min 0 max 63.36	erst 0 zuletzt 0 Unit_KiloMeterPerHour
+Kombi_01.KBI_im_Stellgliedtest	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_02.KBI_Aussen_Temp_gef	4 Werte	min 4 max 5.5	erst 4 zuletzt 5 Unit_DegreCelsi
+Kombi_02.KBI_FStatus_Tank	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_02.KBI_Inhalt_Tank	2 Werte	min 10 max 11	erst 11 zuletzt 10 Unit_Liter
+Kombi_02.KBI_QBit_Aussen_Temp_gef	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Kombi_02.KBI_Standzeit_02	50+ Werte	min 0 max 3867	erst 3867 zuletzt 20 Unit_Secon
+Kombi_03.KBI_BCmE_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_03.KBI_Max_Tankinhalt	1 Werte	min 66 max 66	erst 66 zuletzt 66 
+Kombi_03.KBI_Nachtanken_erkannt	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_03.KBI_Reifenumfang	1 Werte	min 2050 max 2050	erst 2050 zuletzt 2050 Unit_MilliMeter
+Kombi_03.KBI_Reifenumfang_Sekundaer	1 Werte	min 0 max 0	erst 0 zuletzt 0 Unit_MilliMeter
+Kombi_03.KBI_Sparhinweis_quittiert	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Kombi_03.KBI_Tankfuellstand_Prozent	3 Werte	min 15 max 17	erst 17 zuletzt 15 Unit_PerCent
+Kombi_03.KBI_Tankinhalt_hochaufl	11 Werte	min 10.3 max 11.3	erst 11.3 zuletzt 10.3 Unit_Liter
+Kombi_03.KBI_Variante	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Kombi_03.KBI_Variante_USA	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LDW_02.LDW_Anlaufsp_VLR	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LDW_02.LDW_Anlaufzeit_VLR	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LDW_02.LDW_Codierinfo_fuer_VLR	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LDW_02.LDW_DLC	50+ Werte	min -1.25 max 1.25	erst 0.29 zuletzt 0.09 Unit_Meter
+LDW_02.LDW_Frontscheibenheizung_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LDW_02.LDW_Gong	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LDW_02.LDW_KD_Fehler	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LDW_02.LDW_Lernmodus	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LDW_02.LDW_Lernmodus_links	3 Werte	min 1 max 3	erst 1 zuletzt 1 
+LDW_02.LDW_Lernmodus_rechts	3 Werte	min 1 max 3	erst 1 zuletzt 1 
+LDW_02.LDW_SW_Warnung_links	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+LDW_02.LDW_SW_Warnung_rechts	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+LDW_02.LDW_Seite_DLCTLC	2 Werte	min 0 max 1	erst 0 zuletzt 1 
+LDW_02.LDW_Status_LED_gelb	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LDW_02.LDW_Status_LED_gruen	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+LDW_02.LDW_TLC	31 Werte	min 0 max 3	erst 3 zuletzt 3 Unit_Secon
+LDW_02.LDW_Texte	2 Werte	min 0 max 8	erst 0 zuletzt 0 
+LDW_02.LDW_Vib_Amp_VLR	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LDW_02.LDW_Warnung_links	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LDW_02.LDW_Warnung_rechts	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LH_EPS_01.EPS_ARA_Status	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LH_EPS_01.EPS_Akustiksignal	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LH_EPS_01.EPS_Anf_KL	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LH_EPS_01.EPS_Charisma_FahrPr	3 Werte	min 0 max 3	erst 2 zuletzt 2 
+LH_EPS_01.EPS_Charisma_Status	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+LH_EPS_01.EPS_Endanschlag	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LH_EPS_01.EPS_Fehlerlampe	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LH_EPS_01.EPS_Lenkerposition	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+LH_EPS_01.EPS_PLA_Abbruch	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LH_EPS_01.EPS_PLA_Fehler	2 Werte	min 0 max 1	erst 0 zuletzt 1 
+LH_EPS_01.EPS_PLA_Status	3 Werte	min 1 max 8	erst 8 zuletzt 1 
+LH_EPS_01.EPS_SpannungsAnf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+LH_EPS_01.EPS_Warnungen	2 Werte	min 0 max 3	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Abblendlicht_Anf	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+Licht_Anf_01.BCM1_Adaptive_Lichtvert_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Allwetterlicht_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Autobahnlicht_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_CH_LH_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_CH_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Fernlicht_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_GLW_Fernlicht_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Gleitende_Leuchtw_Anf	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Kurvenlicht_links_Anf	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Kurvenlicht_rechts_Anf	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_LH_aktiv	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Nebellicht_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Nebelschluss_Ahg_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Nebelschluss_Fzg_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Parklicht_li_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Parklicht_re_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Regenlicht_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Schlusslicht_Anf	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+Licht_Anf_01.BCM1_Signaturlicht_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Standlicht_Anf	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+Licht_Anf_01.BCM1_Tagfahrlicht_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Touristen_Licht_Anf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_Anf_01.BCM1_Umfeldleuchten_Anf	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+Licht_Anf_01.BCM_Rueckfahrlicht_Anf	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Licht_hinten_01.BCM2_Bremsl_durch_ECD	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Licht_hinten_01.LH_3_Bremsl_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Aussenlicht_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Blinker_HL_akt	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Blinker_HR_akt	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Blinker_li_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Blinker_re_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Brems_Blk_li_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Brems_Blk_re_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Bremsl_li_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Bremsl_li_ges_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Bremsl_re_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Bremsl_re_ges_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Bremslicht_H_aktiv	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Kennzl_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Nebel_li_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Nebel_mi_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Nebel_re_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Nebelschluss_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Parklicht_HL_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Parklicht_HR_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Rueckf_li_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Rueckf_mi_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Rueckf_re_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Rueckfahrlicht_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_SL_BRL_BLK_li_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_SL_BRL_BLK_re_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Schluss_Brems_Nebel_li_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Schluss_Brems_Nebel_re_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Schluss_Brems_li_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Schluss_Brems_re_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Schluss_Nebel_li_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Schluss_Nebel_re_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Schlusslicht_li_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Schlusslicht_re_def	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Licht_hinten_01.LH_Standlicht_H_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_04.MO_Anzeigedrehz	50+ Werte	min 0 max 4542	erst 807 zuletzt 0 Unit_MinutInver
+Motor_04.MO_Istgang	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_04.MO_KVS	50+ Werte	min 0 max 32766	erst 13569 zuletzt 12521 Unit_MicroLiter
+Motor_04.MO_KVS_Ueberlauf	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+Motor_04.MO_Ladedruck	50+ Werte	min 0 max 1.97	erst 0.3 zuletzt 0 Unit_Bar
+Motor_04.MO_Oeldruck	1 Werte	min 9.92 max 9.92	erst 9.92 zuletzt 9.92 Unit_Bar
+Motor_04.MO_Schaltempf_verfbar	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_04.MO_Sollgang	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_07.MO_Absperrventil_oeffnen	2 Werte	min 0 max 2	erst 2 zuletzt 2 
+Motor_07.MO_Ansaugluft_Temp	35 Werte	min 16.5 max 142.5	erst 38.25 zuletzt 24.75 Unit_DegreCelsi
+Motor_07.MO_Getriebe_kuehlen	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Motor_07.MO_HYB_Fehler_HV_Netz	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_07.MO_Heizungspumpenansteuerung	7 Werte	min 0 max 100	erst 60 zuletzt 100 Unit_PerCent
+Motor_07.MO_Hoeheninfo	1 Werte	min 0.97625 max 0.97625	erst 0.97625 zuletzt 0.97625 
+Motor_07.MO_Kennfeldk	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_07.MO_Kuehlmittel_Temp	50+ Werte	min 68.25 max 107.25	erst 75 zuletzt 100.5 Unit_DegreCelsi
+Motor_07.MO_Mom_Traegheit_02	1 Werte	min 0.25 max 0.25	erst 0.25 zuletzt 0.25 Unit_KiloGramMeterSquar
+Motor_07.MO_Nachlaufzeit_Heizungspumpe	8 Werte	min 0 max 120	erst 0 zuletzt 120 Unit_Secon
+Motor_07.MO_Oel_Temp	50+ Werte	min -40 max 90	erst 55 zuletzt 84 Unit_DegreCelsi
+Motor_07.MO_QBit_Ansaugluft_Temp	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Motor_07.MO_QBit_Kuehlmittel_Temp	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_07.MO_QBit_Oel_Temp	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_07.MO_SpannungsAnf	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Motor_07.MO_Stellgliedtest_Soundaktuator	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_07.MO_Versionsinfo	1 Werte	min 16 max 16	erst 16 zuletzt 16 
+Motor_07.MO_aktives_Getriebeheizen	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Motor_09.MO_CO2_Faktor	1 Werte	min 0 max 0	erst 0 zuletzt 0 Unit_GramPerLiter
+Motor_09.MO_E85_Sensor	1 Werte	min 130 max 130	erst 130 zuletzt 130 Unit_PerCent
+Motor_09.MO_ITM_Kuehlmittel_Temp	9 Werte	min 80.25 max 90	erst 87 zuletzt 90 Unit_DegreCelsi
+Motor_09.MO_Kraftstofffilter_Wasser	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_09.SCR_Akustik	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_09.SCR_Anz_Motorstarts	1 Werte	min 15 max 15	erst 15 zuletzt 15 
+Motor_09.SCR_Inducement_Strategie	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_09.SCR_Reichweite	1 Werte	min 32767 max 32767	erst 32767 zuletzt 32767 
+Motor_09.SCR_Systemfehler	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_09.SCR_Text	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_09.SCR_Warnstufe_1	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_09.SCR_Warnstufe_2	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_Aussp_Anlass	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+Motor_14.MO_BKV_Unterdruckwarnung	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_BLS	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Motor_14.MO_EKlKomLeiRed	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_Ext_E_Fahrt_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_Fahrer_bremst	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Motor_14.MO_Freig_Anlass	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_Freig_Reku	3 Werte	min 1 max 3	erst 2 zuletzt 3 
+Motor_14.MO_Freigabe_Segeln	2 Werte	min 0 max 1	erst 0 zuletzt 1 
+Motor_14.MO_Gangposition	1 Werte	min 14 max 14	erst 14 zuletzt 14 
+Motor_14.MO_HYB_Fahrbereitschaft	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_Handshake_STH	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_Interlock	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+Motor_14.MO_Kickdown	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_Kl_50	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Motor_14.MO_Kl_75	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+Motor_14.MO_Klima_Eingr	2 Werte	min 0 max 1	erst 0 zuletzt 1 
+Motor_14.MO_Konsistenz_Bremsped	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_Kuppl_schalter	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_Motor_laeuft	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+Motor_14.MO_PTC_Status	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+Motor_14.MO_QBit_Fahrer_bremst	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_QBit_Gangposition	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_Remotestart_Betrieb	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_Signalquelle_Gangposition	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Motor_14.MO_StartStopp_Fahrerwunsch	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+Motor_14.MO_StartStopp_Motorstopp	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_StartStopp_Status	3 Werte	min 1 max 3	erst 1 zuletzt 1 
+Motor_14.MO_StartStopp_Wiederstart	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_14.MO_Status_Zylabschalt_01	2 Werte	min 0 max 1	erst 0 zuletzt 1 
+Motor_14.MO_Timeout_ESP	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_16.MO_DPF_reg	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_16.MO_Heizstrom_EKAT	1 Werte	min 0 max 0	erst 0 zuletzt 0 Unit_Amper
+Motor_16.MO_Heizstrom_SCR	1 Werte	min 0 max 0	erst 0 zuletzt 0 Unit_Amper
+Motor_16.MO_SpannungsAnf_02	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Motor_16.TSK_Fahrzeugmasse_02	1 Werte	min 1600 max 1600	erst 1600 zuletzt 1600 Unit_KiloGram
+Motor_16.TSK_QBit_Fahrzeugmasse	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Motor_16.TSK_QBit_Steigung	2 Werte	min 0 max 1	erst 0 zuletzt 1 
+Motor_16.TSK_Steigung	27 Werte	min -101.6 max 9.6	erst 1.42109e-14 zuletzt -101.6 Unit_PerCent
+Motor_18.MO_Anzahl_Abgesch_Zyl	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_18.MO_Drehzahl_Warnung	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_18.MO_E85_BS_Texte	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_18.MO_Eis_Offroad_LED	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_18.MO_Hybrid_StartStopp_LED	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+Motor_18.MO_Zylabsch_Texte	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_18.MO_obere_Drehzahlgrenze	5 Werte	min 6800 max 8150	erst 6800 zuletzt 6800 Unit_MinutInver
+Motor_26.MO_HYB_Status_HV_Ladung	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_HYB_Text_1	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_HYB_Text_2	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_HYB_Text_3	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_HYB_Text_4	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_HYB_Text_5	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_HYB_Text_6	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_HYB_Text_7	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_Heissleuchte	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_OBD2_Lampe	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Motor_26.MO_Partikel_Lampe	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_Systemlampe	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Motor_26.MO_Tankdeckel_Lampe	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_Text_Motorstart	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_Text_Partikelfil_Reg	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_Text_Tankdeckelwarn	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_Winterfahrprog	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.MO_Zustand_HWP	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.WIV_Anzeige_aktiv	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+Motor_26.WIV_Oeldr_Warn_Motor	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.WIV_Oelmenge	2 Werte	min 0 max 1000	erst 1000 zuletzt 1000 Unit_MilliLiter
+Motor_26.WIV_Oelmin_Warn	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.WIV_Oelstand	2 Werte	min 0 max 87.5	erst 87.5 zuletzt 87.5 Unit_PerCent
+Motor_26.WIV_Oelstand_nicht_vorhanden	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.WIV_Oelsystem_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.WIV_Schieflage	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.WIV_Sensorfehler	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.WIV_Ueberfuell_Warn	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.WIV_Ueberfuell_deaktiv	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+Motor_26.WIV_Unterfuell_Warn	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.WIV_laufender_Motor	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.WIV_nachfuellanzeige_ein	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_26.WIV_nicht_betriebswarm	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_Code_01.MO_Abgastyp_EOBD	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Motor_Code_01.MO_Abgastyp_OBD	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_Code_01.MO_Ansaugsystem	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_Code_01.MO_Anzahl_Zyl	1 Werte	min 4 max 4	erst 4 zuletzt 4 
+Motor_Code_01.MO_Code	1 Werte	min 43 max 43	erst 43 zuletzt 43 
+Motor_Code_01.MO_DPF_verbaut	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_Code_01.MO_Einspritzart	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Motor_Code_01.MO_Faktor_Momente_02	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Motor_Code_01.MO_Getriebe_Code	1 Werte	min 24 max 24	erst 24 zuletzt 24 
+Motor_Code_01.MO_Hubraum	1 Werte	min 2 max 2	erst 2 zuletzt 2 Unit_Liter
+Motor_Code_01.MO_Hybridfahrzeug	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Motor_Code_01.MO_Kraftstoffart	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Motor_Code_01.MO_Leistung	2 Werte	min 0 max 200	erst 200 zuletzt 200 Unit_KiloWatt
+Motor_Code_01.MO_StartStopp_Codiert	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Motor_Code_01.TSK_Codierung	2 Werte	min 5 max 7	erst 5 zuletzt 5 
+NMH_Gateway.NM_Gateway_ACAN_Aktivitaet	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+NMH_Gateway.NM_Gateway_Bedien_LIN_Aktivitaet	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_Car_Wakeup	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_DiagCAN_Aktivitaet	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_ECAN_Aktivitaet	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_EM_Aktivitaet	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_Energie_LIN_Aktivi000	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_FCAN_Aktivitaet	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+NMH_Gateway.NM_Gateway_ICAN_Aktivitaet	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_KCAN_Aktivitaet	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_NL_EM	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_NL_Shutdown	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_NL_Spg_Messung	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_NL_Wakeup_Monitor	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_NM_State	2 Werte	min 1 max 4	erst 4 zuletzt 4 
+NMH_Gateway.NM_Gateway_NM_aktiv_Diagnose	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_NM_aktiv_KL15	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+NMH_Gateway.NM_Gateway_NM_aktiv_Tmin	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_SNI	1 Werte	min 16 max 16	erst 16 zuletzt 16 
+NMH_Gateway.NM_Gateway_UDS_CC	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+NMH_Gateway.NM_Gateway_Wakeup	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+OBD_01.OBD_Abs_Load_Val	50+ Werte	min 0 max 178.824	erst 20 zuletzt 0 Unit_PerCent
+OBD_01.OBD_Abs_Pedal_Pos	50+ Werte	min 14.5098 max 62.3529	erst 14.5098 zuletzt 14.5098 Unit_PerCent
+OBD_01.OBD_Abs_Throttle_Pos	50+ Werte	min 9.80392 max 86.6667	erst 12.549 zuletzt 16.0784 Unit_PerCent
+OBD_01.OBD_Calc_Load_Val	50+ Werte	min 0 max 94.5098	erst 12.1569 zuletzt 0 Unit_PerCent
+OBD_01.OBD_Driving_Cycle	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+OBD_01.OBD_Eng_Cool_Temp	39 Werte	min 65 max 103	erst 72 zuletzt 98 Unit_DegreCelsi
+OBD_01.OBD_Kaltstart_Denominator	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+OBD_01.OBD_Minimum_Trip	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+OBD_01.OBD_Normed_Trip	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+OBD_01.OBD_Warm_Up_Cycle	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+OBD_Tankgeber_01.OBD_TG_F_Status_1	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+OBD_Tankgeber_01.OBD_TG_F_Status_2	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+OBD_Tankgeber_01.OBD_TG_F_Status_3	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+OBD_Tankgeber_01.OBD_TG_F_Status_4	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+OBD_Tankgeber_01.OBD_TG_Sens_Rohwert_1	50+ Werte	min 0 max 279	erst 204 zuletzt 220 Unit_Ohm
+OBD_Tankgeber_01.OBD_TG_Sens_Rohwert_2	2 Werte	min 0 max 263	erst 263 zuletzt 263 Unit_Ohm
+OBD_Tankgeber_01.OBD_TG_Sens_Rohwert_3	1 Werte	min 0 max 0	erst 0 zuletzt 0 Unit_Ohm
+OBD_Tankgeber_01.OBD_TG_Sens_Rohwert_4	1 Werte	min 0 max 0	erst 0 zuletzt 0 Unit_Ohm
+PSD_04.PSD_Object_Index	50+ Werte	min 0 max 63	erst 13 zuletzt 8 
+PSD_05.PSD_Current_Route_Index	49 Werte	min 0 max 63	erst 2 zuletzt 57 
+PSD_05.Route_Distance_Remaining	25 Werte	min 0 max 24	erst 11 zuletzt 11 
+RGS_VL_01.RGS_VL_Charisma_FahrPr	3 Werte	min 0 max 3	erst 2 zuletzt 2 
+RGS_VL_01.RGS_VL_Charisma_Status	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+RGS_VL_01.RGS_VL_PC_Aktuator_Fenster	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+RGS_VL_01.RGS_VL_PC_Aktuator_Schiebedach	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+RGS_VL_01.RGS_VL_PC_Aktuator_Sitz	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+RGS_VL_01.RGS_VL_PC_Aktuator_Warnblinken	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+RGS_VL_01.RGS_VL_Precrash_Basis	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+RGS_VL_01.RGS_VL_Precrash_Front	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+RGS_VL_01.RGS_VL_Precrash_Rear	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+RGS_VL_01.RGS_VL_Texte	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+RGS_VL_01.RGS_VL_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+STH_01.STH_EKP_Anst	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+STH_01.STH_Fehlerstatus	2 Werte	min 0 max 2	erst 0 zuletzt 2 
+STH_01.STH_Funk_aus	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+STH_01.STH_Funk_ein	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+STH_01.STH_Geblaese	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+STH_01.STH_Heizleistung	11 Werte	min 0 max 250	erst 0 zuletzt 0 
+STH_01.STH_KD_Fehler	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+STH_01.STH_KVS	19 Werte	min 0 max 18	erst 0 zuletzt 0 Unit_MilliLiter
+STH_01.STH_KVS_Ueberlauf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+STH_01.STH_LED	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+STH_01.STH_Motorvorwaermung	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+STH_01.STH_Pumpe_ein	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+STH_01.STH_Servicemode	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+STH_01.STH_Start_folgt	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+STH_01.STH_Ventil_Status	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+STH_01.STH_Ventiloeffnungszeit	1 Werte	min 0 max 0	erst 0 zuletzt 0 Unit_Minut
+STH_01.STH_Waermeeintrag	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+STH_01.STH_Wassertemp	50+ Werte	min -0.25 max 150.5	erst 72.5 zuletzt 97.25 Unit_DegreCelsi
+STH_01.STH_Zusatzheizung	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+STH_01.STH_war_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.ASW_Kombitexte	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.ASW_Status	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.ASW_Warnung_BFS	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.ASW_Warnung_FS	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.HRE_Anzeigetexte	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.Heckradar_Kombitexte	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.RCTA_Kombitexte	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.SWA_Anzeigen	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.SWA_Blindheit_erkannt	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.SWA_FT_RueckLED	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.SWA_Gischtzaehler	1 Werte	min 0 max 0	erst 0 zuletzt 0 Unit_PerCent
+SWA_01.SWA_Infostufe_SWA_li	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.SWA_Infostufe_SWA_re	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+SWA_01.SWA_Kolonne_li	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+SWA_01.SWA_Kolonne_mi	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+SWA_01.SWA_Kolonne_re	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.SWA_Sta_aktiv	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+SWA_01.SWA_Sta_passiv	2 Werte	min 0 max 1	erst 1 zuletzt 1 
+SWA_01.SWA_Standziele_li	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.SWA_Standziele_re	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.SWA_Warnung_SWA_li	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.SWA_Warnung_SWA_re	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.SWA_rel_Fehler	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+SWA_01.SWA_rel_Nichtverf	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Systeminfo_01.GW_KD_Fehler	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Systeminfo_01.SI_BUS_01	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Systeminfo_01.SI_BUS_02	2 Werte	min 0 max 1	erst 0 zuletzt 1 
+Systeminfo_01.SI_BUS_03	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Systeminfo_01.SI_BUS_04	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Systeminfo_01.SI_BUS_05	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Systeminfo_01.SI_BUS_06	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Systeminfo_01.SI_BUS_07	2 Werte	min 0 max 1	erst 0 zuletzt 0 
+Systeminfo_01.SI_BUS_08	2 Werte	min 0 max 1	erst 0 zuletzt 1 
+Systeminfo_01.SI_BUS_09	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Systeminfo_01.SI_BUS_10	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Systeminfo_01.SI_BUS_11	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Systeminfo_01.SI_BUS_12	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Systeminfo_01.SI_BUS_13	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Systeminfo_01.SI_BUS_14	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Systeminfo_01.SI_BUS_15	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Systeminfo_01.SI_NWDF	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+Systeminfo_01.SI_NWDF_gueltig	1 Werte	min 1 max 1	erst 1 zuletzt 1 
+Systeminfo_01.SI_QRS_Mode	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Systeminfo_01.SI_Rollenmode	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+Systeminfo_01.SI_Sammel_SG_Fehler	2 Werte	min 0 max 1	erst 0 zuletzt 1 
+Systeminfo_01.SI_Sammelfehler	2 Werte	min 0 max 1	erst 0 zuletzt 1 
+Systeminfo_01.SI_T_Mode	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+TSK_07.MO_Motorlaufwarnung	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+TSK_07.TSK_Akustik	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+TSK_07.TSK_Fahrzeugstatus_GRA	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+TSK_07.TSK_Fahrzeugstatus_Limiter	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+TSK_07.TSK_Limiter_Anzeige	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+TSK_07.TSK_Limiter_Fahrerinfo	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+TSK_07.TSK_Status_Anzeige	2 Werte	min 0 max 1	erst 0 zuletzt 1 
+TSK_07.TSK_Texte	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+TSK_07.TSK_Texte_Primaeranz	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+TSK_07.TSK_Wunschgeschw	1 Werte	min 327.04 max 327.04	erst 327.04 zuletzt 327.04 Unit_KiloMeterPerHour
+WBA_03.WBA_Fahrstufe_02	7 Werte	min 0 max 8	erst 1 zuletzt 0 
+WBA_03.WBA_GE_Texte	2 Werte	min 0 max 1	erst 1 zuletzt 0 
+WBA_03.WBA_GE_Warnung_02	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+WBA_03.WBA_Schaltschema	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+WBA_03.WBA_Segeln_aktiv	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+WBA_03.WBA_ZielFahrstufe	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+WBA_03.WBA_eing_Gang_02	8 Werte	min 0 max 10	erst 10 zuletzt 10 
+WIV_01.WIV_Russindex	1 Werte	min 0 max 0	erst 0 zuletzt 0 
+WIV_01.WIV_Verschleissindex	50+ Werte	min 0 max 8.32e-06	erst 6e-07 zuletzt 0 
+WIV_01.WIV_W_max	1 Werte	min 31000 max 31000	erst 31000 zuletzt 31000 Unit_KiloMeter
+WIV_01.WIV_W_min	1 Werte	min 17000 max 17000	erst 17000 zuletzt 17000 Unit_KiloMeter
+WIV_01.WIV_t_max	1 Werte	min 24 max 24	erst 24 zuletzt 24 Unit_Month
+WIV_01.WIV_t_min	1 Werte	min 12 max 12	erst 12 zuletzt 12 Unit_Month
