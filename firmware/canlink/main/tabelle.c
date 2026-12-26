@@ -154,7 +154,7 @@ int tab_lesen(const char *text, size_t n, tab_zeile_t **zeilen, char *fehler, si
         t->abstand_s = (uint16_t)u;
         if (!feld(f[12], fl[12], t->titel, sizeof t->titel)) { fehler_setzen(fehler, fn, nr, "Titel zu lang"); goto schlecht; }
         if (k == 14) {
-            char o[200];
+            char o[280];
             if (!feld(f[13], fl[13], o, sizeof o)) { fehler_setzen(fehler, fn, nr, "Optionen zu lang"); goto schlecht; }
             char *rest = NULL;
             for (char *w = strtok_r(o, ",", &rest); w; w = strtok_r(NULL, ",", &rest)) {
@@ -171,7 +171,9 @@ int tab_lesen(const char *text, size_t n, tab_zeile_t **zeilen, char *fehler, si
                 else if (w[0] == 'u' && t->art == 's' && zahl_u(w + 1, 10, 0xFFFFFFFFul, &u)) { t->hat_leer = true; t->leer = u; }
                 else if (w[0] == 'g' && t->art == 's' && zahl_u(w + 1, 10, 255, &u) && u > 0) t->spitze = (uint8_t)u;
                 else if (w[0] == 'p' && zahl_u(w + 1, 10, 6, &u)) t->stellen = (int8_t)u;
-                else if (w[0]) { fehler_setzen(fehler, fn, nr, "Option unbekannt (l, eN, tR=T/..., n, h, k, mN, d, pN, xR, zR, uR, gN)"); goto schlecht; }
+                else if (!strcmp(w, "c") && t->art == 's') t->zaehler = true;
+                else if (w[0] == 'v' && t->art == 's' && t->laenge < 64 && zahl_u(w + 1, 10, 63, &u)) { t->hat_vz = true; t->vz_bit = (uint8_t)u; }
+                else if (w[0]) { fehler_setzen(fehler, fn, nr, "Option unbekannt (l, eN, tR=T/..., n, h, k, mN, d, pN, xR, zR, uR, gN, c, vB)"); goto schlecht; }
             }
         }
         if (!lage_ok(t)) { fehler_setzen(fehler, fn, nr, "Bits passen nicht in 8 Byte"); goto schlecht; }
@@ -228,6 +230,10 @@ bool tab_roh(const tab_zeile_t *z, const uint8_t *d, uint8_t dlc, uint64_t *roh)
             if (bit == 0) { byte++; bit = 7; } else bit--;
         }
     }
+    if (z->hat_vz) {
+        if ((unsigned)z->vz_bit >= (unsigned)dlc * 8u) return false;
+        if (v && ((d[z->vz_bit / 8] >> (z->vz_bit % 8)) & 1u)) v |= TAB_MINUS;
+    }
     *roh = v;
     return true;
 }
@@ -235,6 +241,8 @@ bool tab_roh(const tab_zeile_t *z, const uint8_t *d, uint8_t dlc, uint64_t *roh)
 double tab_wert(const tab_zeile_t *z, uint64_t roh)
 {
     double x;
+    bool minus = z->hat_vz && (roh & TAB_MINUS);
+    if (z->hat_vz) roh &= ~TAB_MINUS;
     if (z->vorzeichen && z->laenge < 64 && (roh >> (z->laenge - 1)) & 1u) {
         int64_t s = (int64_t)(roh | ~((1ull << z->laenge) - 1));
         x = (double)s;
@@ -243,7 +251,9 @@ double tab_wert(const tab_zeile_t *z, uint64_t roh)
     } else {
         x = (double)roh;
     }
-    return x * z->faktor + z->versatz;
+    if (minus) x = -x;
+    x = x * z->faktor + z->versatz;
+    return x == 0 ? 0 : x;   // nie "-0" melden
 }
 
 int32_t tab_zehntel(const tab_zeile_t *z, uint64_t roh)

@@ -4,9 +4,9 @@ Was die Anzeigen und Befehle tun und warum gerade so. Die Botschaften dazu stehe
 
 ## Regeln für alle Anzeigen
 
-- **Im Schlaf:** Was sich am geparkten Auto ändern kann (Temperaturen, Spannung, alles vom Heizgerät, Motorwerte), zeigt „nicht verfügbar“ (Tabellenoption `l`). Was sich nicht ändern kann (Türen, Schloss, Fenster, Licht, Tank, Kilometer, Klima-Bedienung, Lenkung, Wischer, Fahrmodus), behält den letzten Wert.
-- **Bei Zündung aus** behauptet keine Anzeige etwas, das nicht sein kann. Manche Werte lässt das Auto beim Abstellen auf dem Fahrwert stehen; dafür gibt es die Option `zR` (Gurte „Nicht angelegt“, „ACC Status“ „Aus“). Die Fahrstufe trägt `h` und bleibt auf P, weil das Auto einen Leerwert nachschiebt.
-- **Warnungen** zeigen Ja/Nein, neue ebenso anlegen (Art `s` mit `t0=Nein/1=Ja`). Die Lampen tragen `m10`, die Motorkontrollleuchte `m5`: Sie leuchten bei jedem Einschalten der Zündung zur Probe und zählen erst, wenn der Motor so viele Sekunden läuft.
+- **Im Schlaf:** Was sich am geparkten Auto ändern kann (Temperaturen, Spannung, alles vom Heizgerät, Motorwerte), zeigt „nicht verfügbar“ (Tabellenoption `l`). Was sich nicht ändern kann (Türen, Schloss, Fenster, Licht, Tank, Ölstand, Kilometer, Klima-Bedienung, Lenkung, Wischer, Fahrmodus), behält den letzten Wert.
+- **Bei Zündung aus** behauptet keine Anzeige etwas, das nicht sein kann. Manche Werte lässt das Auto beim Abstellen auf dem Fahrwert stehen; dafür gibt es die Option `zR` (Gurte „Nicht angelegt“, „ACC Status“ „Aus“, „ACC Wunschgeschwindigkeit“ „unbekannt“). Die Fahrstufe trägt `h` und bleibt auf P, weil das Auto einen Leerwert nachschiebt.
+- **Warnungen** zeigen Ja/Nein, auch „Motor Kontrollleuchte“ und „Tank Reserve“; neue ebenso anlegen (Art `s` mit `t0=Nein/1=Ja`). Die Lampen tragen `m10`, die Motorkontrollleuchte `m5`: Sie leuchten bei jedem Einschalten der Zündung zur Probe und zählen erst, wenn der Motor so viele Sekunden läuft.
 - **Namen:** „Bereich Teil Eigenschaft“, Kennung `<art>.superb_<name>`. Eine feste Entität darf nie so heißen wie eine Tabellenzeile, die noch auf einer Box gespeichert sein kann, sonst nimmt das Abmelden der alten Zeile sie mit.
 - **Bedienbares** ist grau, solange die Box nicht verbunden ist, weil ein Befehl dann verfiele. Das gilt auch für jeden neuen Eintrag.
 - **Nach einem Reset** von Home Assistant steht alles auf „unbekannt“, bis das Auto den Wert zum ersten Mal sendet. Knöpfe zeigen immer „unbekannt“, bis sie einmal gedrückt wurden.
@@ -65,7 +65,9 @@ Was die Anzeigen und Befehle tun und warum gerade so. Die Botschaften dazu stehe
 
 - **„Letzte Fahrt“** rechnet die Box aus dem Zähler des Motors. Der Wert „ab Start“ des Autos zieht Fahrten mit kurzer Pause zusammen und endet bei 40,9 l/100 km. Eine Pause unter 2 min zählt zur selben Fahrt. Der Sprit der Standheizung fehlt, weil der Bus beim Heizen schläft.
 - **Beschleunigung:** gemeldet wird der Spitzenwert seit der letzten Meldung (Option `gN`), sonst ginge ein kurzes starkes Bremsen verloren.
-- **Lenkung:** Betrag und Richtung sind getrennt, weil die Botschaft sie so trägt. Die ACC-Wunschgeschwindigkeit behält den letzten Wert, solange das Auto keinen meldet.
+- **Lenkung:** „Lenkung Winkel“ trägt die Richtung im Vorzeichen, Minus ist links (Option `v42`, die Botschaft sendet Betrag und Richtung getrennt). Gemeldet wird der größte Ausschlag seit der letzten Meldung (`g5`), damit die Spitze einer Kurve nicht verloren geht; unter 0,5° gilt als geradeaus. Eine eigene Anzeige für die Richtung gibt es nicht: Sie spränge bei Geradeausfahrt im Sekundentakt.
+- **ACC:** Die Wunschgeschwindigkeit behält in der Fahrt den letzten Wert, solange das Auto keinen meldet.
+- **Kilometerstand:** ein Zähler (Option `c`), damit die Statistik in Home Assistant die gefahrenen Kilometer je Zeitraum zeigt statt eines Mittelwerts.
 - **Service:** Das Auto führt zwei Fälligkeiten (vermutlich Inspektion und Ölwechsel), gezeigt wird die frühere.
 - **ESP:** „Ja“ für wenige Sekunden heißt Eingriff, dauerhaft „Ja“ heißt Störung. Die ABS-Lampe leuchtet nur bei einer Störung.
 - Öldruck, Ölstand, Bremsbelag, Bremsflüssigkeit, Wischwasser und Kühlmittel stammen aus der DBC-Datei und haben noch nie ausgelöst.

@@ -4,7 +4,7 @@
 #include <stdbool.h>
 #include <stddef.h>
 
-#define FW_VERSION "2.5.2"
+#define FW_VERSION "2.6.1"
 #define GERAET_ID  "canlink_superb"       // Kennung des Geraets in Home Assistant
 #define THEMA      "canlink/superb"       // Wurzel aller MQTT-Themen
 

@@ -9,7 +9,7 @@
 fahrt_tempo;0FD;32;16;le;u;0.01;0;km/h;s;speed;2;Fahrt Tempo;p0
 motor_drehzahl;107;24;12;le;u;3;0;U/min;s;;2;Motor Drehzahl;l
 motor_ladedruck;107;39;9;le;u;0.01;0;bar;s;pressure;2;Motor Ladedruck;l
-tank_reserve;30B;16;1;le;u;1;0;;b;;0;Tank Reserve
+tank_reserve;30B;16;1;le;u;1;0;;s;;0;Tank Reserve;t0=Nein/1=Ja
 blinker_warnblinker;366;20;1;le;u;1;0;;b;;0;Blinker Warnblinker
 blinker_links;366;23;1;le;u;1;0;;b;;0;Blinker links
 blinker_rechts;366;24;1;le;u;1;0;;b;;0;Blinker rechts
@@ -21,8 +21,8 @@ fahrt_bremse;3BE;28;1;le;u;1;0;;b;;0;Bremse getreten
 motor_laeuft;3BE;39;1;le;u;1;0;;b;running;0;Motor läuft
 zuendung_schluessel;3C0;16;1;le;u;1;0;;b;;0;Zündung Schlüssel erkannt
 zuendung_an;3C0;17;1;le;u;1;0;;b;power;0;Zündung an
-motor_oelstand;3C7;16;4;le;u;12.5;0;%;s;;60;Motor Ölstand;l,e1
-motor_kontrollleuchte;3C7;49;1;le;u;1;0;;b;;0;Motor Kontrollleuchte;m5
+motor_oelstand;3C7;16;4;le;u;12.5;0;%;s;;60;Motor Ölstand;e1
+motor_kontrollleuchte;3C7;49;1;le;u;1;0;;s;;0;Motor Kontrollleuchte;t0=Nein/1=Ja,m5
 licht_standlicht;3D5;14;1;le;u;1;0;;b;;0;Licht Standlicht
 licht_abblendlicht;3D5;15;1;le;u;1;0;;b;;0;Licht Abblendlicht
 licht_rueckfahrlicht;3D5;23;1;le;u;1;0;;b;;0;Licht Rückfahrlicht
@@ -38,7 +38,7 @@ displays_nachtmodus;5F0;15;1;le;u;1;0;;b;;0;Displays im Nachtmodus;l
 motor_ansauglufttemperatur;640;8;8;le;u;0.75;-48;°C;s;temperature;30;Motor Ansauglufttemperatur;l,e2
 motor_oeltemperatur;640;16;8;le;u;1;-60;°C;s;temperature;30;Motor Öltemperatur;l,e2
 motor_kuehlmitteltemperatur;640;24;8;le;u;0.75;-48;°C;s;temperature;30;Motor Kühlmitteltemperatur;l,e2
-fahrt_kilometerstand;6B2;8;20;le;u;1;0;km;s;distance;60;Fahrt Kilometerstand;p0
+fahrt_kilometerstand;6B2;8;20;le;u;1;0;km;s;distance;60;Fahrt Kilometerstand;p0,c
 fahrt_standzeit;6B7;20;17;le;u;0.0166667;0;min;s;duration;60;Standzeit vor Fahrtbeginn;l,p0
 aussen_temperatur;6B7;56;8;le;u;0.5;-50;°C;s;temperature;30;Außen Temperatur;l
 tank_fuellstand;6B8;18;7;le;u;1;0;%;s;;60;Tank Füllstand
@@ -53,7 +53,7 @@ klappe_motorhaube;65A;31;1;le;u;1;0;;b;opening;0;Klappe Motorhaube
 schloss_abgeschlossen;3D0;1;1;le;u;1;0;;s;;0;Auto abgeschlossen;t0=Nein/1=Ja
 tuer_innen_gesperrt;3D0;2;1;le;u;1;0;;b;;0;Tür von innen gesperrt
 schloss_aktion;593;54;2;le;u;1;0;;s;;0;Schloss letzte Aktion;t1=Verriegelt/2=Entriegelt,h
-schloss_ausloeser;593;48;6;le;u;1;0;;s;;0;Schloss letzter Auslöser;t4=Funk/5=Funk Klappe/6=Kessy Fahrer/7=Kessy Beifahrer/8=Kessy hinten L/9=Kessy hinten R/10=Kessy Klappe/15=Wiederverriegelt/18=Anfahren/19=Griff innen/21=App/27=Knopf innen/34=Taste Klappe,h
+schloss_ausloeser;593;48;6;le;u;1;0;;s;;0;Schloss letzter Auslöser;t4=Funk/5=Funk Klappe/6=Kessy Fahrer/7=Kessy Beifahrer/8=Kessy hinten links/9=Kessy hinten rechts/10=Kessy Klappe/15=Wiederverriegelt/18=Anfahren/19=Griff innen/21=App/27=Knopf innen/34=Taste Klappe,h
 fenster_fahrer;3D0;24;8;le;u;0.5155;0;%;s;;2;Fenster Fahrer Öffnung;p0
 fenster_beifahrer;3D1;24;8;le;u;0.5181;0;%;s;;2;Fenster Beifahrer Öffnung;p0
 fenster_hinten_links;3CE;24;8;le;u;0.5128;0;%;s;;2;Fenster hinten links Öffnung;p0
@@ -100,14 +100,13 @@ klima_frontscheibe_bap;1BA0012D;0;8;le;u;1;0;;i;;0;
 klima_max_bap;1BA0012E;0;8;le;u;1;0;;i;;0;
 klima_luft_bap;1BA0011E;0;32;le;u;1;0;;i;;0;
 # --- Lenkung, Wischer, ACC, Spurhalteassistent (auswertung/funde.md) ---
-lenkung_winkel;3DA;43;13;le;u;0.1;0;°;s;;2;Lenkung Winkel;p0
-lenkung_richtung;3DA;42;1;le;u;1;0;;s;;2;Lenkung Richtung;t0=Links/1=Rechts
+lenkung_winkel;3DA;43;13;le;u;-0.1;0;°;s;;2;Lenkung Winkel;v42,g5
 wischer_hebel;3D4;16;5;le;u;1;0;;s;;0;Wischer Hebel;t0=Aus/1=Tippwischen/2=Intervall/4=Langsam/8=Schnell/16=Waschen
 wischer_regensensor_stufe;3D4;25;2;le;u;1;1;;s;;0;Wischer Regensensor Stufe
 wischer_laeuft;6A6;0;1;le;u;1;0;;b;running;0;Wischer läuft
 wischer_waschanlage;6A6;1;1;le;u;1;0;;b;;0;Wischer Waschanlage
 acc_status;30C;61;3;le;u;1;0;;s;;0;ACC Status;t0=Aus/1=Startet/2=Bereit/3=Aktiv/4=Übertreten/5=Schaltet ab/6=Fehler/7=Fehler,z0
-acc_wunschgeschwindigkeit;30C;12;10;le;u;0.32;0;km/h;s;speed;0;ACC Wunschgeschwindigkeit;p0,x1023
+acc_wunschgeschwindigkeit;30C;12;10;le;u;0.32;0;km/h;s;speed;0;ACC Wunschgeschwindigkeit;p0,x1023,z1023,u1023
 acc_abstandsstufe;30C;37;3;le;u;1;0;;s;;0;ACC Abstandsstufe
 spurhalteassistent_an;397;36;1;le;u;1;0;;b;;0;Spurhalteassistent eingeschaltet
 spurhalteassistent_lenkt;397;62;1;le;u;1;0;;b;;0;Spurhalteassistent lenkt

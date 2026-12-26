@@ -63,7 +63,7 @@ Reine Rechenlogik (`tabelle.c`, `bap_lesen.c`, `verbrauch_rechnen.c`, `unfall_le
 - Werte mit dem Kennwert „Init“ (alle Bits 1 bis auf das letzte, ab 8 Bit, ohne Vorzeichen) verwirft die Box.
 - `eN` zählt ab der eigenen Pause der Kennung, nicht ab dem Wecken des Busses: Manche Steuergeräte senden erst Minuten nach dem Aufwachen und beginnen mit Platzhaltern ([funde.md](../../auswertung/funde.md)).
 - Die Stillstand-Sperre lässt einen Befehl durch, wenn Tempo und Motor bei Zündung aus oder schlafendem Bus unbekannt sind: Bei Zündung aus sendet das Auto beide oft gar nicht, die Kachel wäre sonst gesperrt.
-- Die Texte einer Zeile (`tR=…`) dürfen zusammen höchstens 191 Byte haben.
+- Die Texte einer Zeile (`tR=…`) dürfen zusammen höchstens 255 Byte haben.
 
 ## Bauen
 

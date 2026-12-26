@@ -28,7 +28,12 @@
 //              Zuendung an etwas aussagen und die das Auto beim Abstellen stehen laesst (Gurt bleibt "angelegt", ACC "bereit"),
 //              uR = Rohwert R (dezimal) als "None" melden (HA: unbekannt; nur Art s): "kein Wert" bei Zahlen mit Einheit,
 //              gN = Spitzenwert (nur Art s): gemeldet wird der groesste Betrag seit der letzten Meldung, auf eine Nachkommastelle,
-//              unter N Zehnteln als 0 (Beschleunigung: ein kurzer Stoss zwischen zwei Meldungen ginge sonst verloren)
+//              unter N Zehnteln als 0 (Beschleunigung: ein kurzer Stoss zwischen zwei Meldungen ginge sonst verloren),
+//              c = Zaehler, der nur steigt (nur Art s): HA fuehrt ihn als total_increasing und rechnet daraus den Zuwachs
+//              je Zeitraum statt eines Mittelwerts (Kilometerstand),
+//              vB = Vorzeichen aus Bit B derselben Nachricht (gezaehlt wie startbit bei le; nur Art s, Laenge < 64): ist das
+//              Bit gesetzt, zaehlt der Rohwert negativ, also wert = -roh * faktor + versatz. Fuer Werte, die Betrag und
+//              Richtung getrennt tragen (Lenkwinkel: Bit 0 = links, mit Faktor -0.1 wird links negativ)
 #pragma once
 #include <stdint.h>
 #include <stddef.h>
@@ -39,6 +44,7 @@
 #endif
 #define TAB_LANG 0x80000000u
 #define TAB_WECHSEL_MAX 8
+#define TAB_MINUS (1ull << 63)   // Option vB: tab_roh legt das Vorzeichen in dieses Bit des Rohwerts
 
 typedef struct {
     char     name[40];
@@ -52,7 +58,7 @@ typedef struct {
     uint16_t abstand_s;
     bool     live;          // Option l
     uint8_t  einschwing_s;  // Option eN
-    char     texte[192];     // Option t, ohne das t: "1=P/2=R"
+    char     texte[256];     // Option t, ohne das t: "1=P/2=R"
     bool     umdrehen;      // Option n
     bool     halte_null;    // Option h: Rohwert 0 nicht melden, letzten Wert halten
     bool     kurz;          // Option k: jeden Wechsel einzeln melden
@@ -66,6 +72,9 @@ typedef struct {
     uint64_t leer;
     uint8_t  spitze;        // Option gN, 0 = aus
     int8_t   stellen;       // Option pN, -1 = nicht gesetzt
+    bool     zaehler;       // Option c
+    bool     hat_vz;        // Option vB: Vorzeichen aus Bit vz_bit der Nachricht
+    uint8_t  vz_bit;
     double   faktor, versatz;
     // Zustand im Betrieb
     uint64_t roh;
@@ -87,7 +96,8 @@ int tab_lesen(const char *text, size_t n, tab_zeile_t **zeilen, char *fehler, si
 // Erste Zeile mit dieser Kennung (oder -1). Alle Zeilen derselben Kennung folgen direkt.
 int tab_erste(const tab_zeile_t *z, int anzahl, uint32_t id);
 
-// Holt den Rohwert aus den Datenbytes. false, wenn die Nachricht zu kurz ist.
+// Holt den Rohwert aus den Datenbytes. false, wenn die Nachricht zu kurz ist. Mit Option vB steht ein negatives
+// Vorzeichen in TAB_MINUS; der Betrag 0 bleibt ohne Vorzeichen, sonst gaebe es zwei verschiedene Nullen.
 bool tab_roh(const tab_zeile_t *z, const uint8_t *d, uint8_t dlc, uint64_t *roh);
 
 // Option g: nimmt einen Rohwert auf und liefert den mit dem groessten Betrag seit dem letzten Ruecksetzen von sp_da (werte.c nach jeder Meldung).

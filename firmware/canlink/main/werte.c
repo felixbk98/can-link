@@ -230,8 +230,9 @@ void werte_nachricht(const can_nachricht_t *m)
             if (s_z[i].einschwing_s && m->t_us - s_z[i].wieder_us < (int64_t)s_z[i].einschwing_s * 1000000) continue;
             s_z[i].zuletzt_us = m->t_us;
             // Kennwert "Init" (alle Bits 1 bis auf das letzte), z. B. Kilometerstand gleich nach dem Aufwachen
-            if (!s_z[i].vorzeichen && s_z[i].laenge >= 8 && s_z[i].laenge < 64 && r == (1ULL << s_z[i].laenge) - 2) continue;
-            if (s_z[i].hat_ungueltig && r == s_z[i].ungueltig) continue;   // Option x: Kennwert "kein Wert"
+            uint64_t betrag = s_z[i].hat_vz ? r & ~TAB_MINUS : r;
+            if (!s_z[i].vorzeichen && s_z[i].laenge >= 8 && s_z[i].laenge < 64 && betrag == (1ULL << s_z[i].laenge) - 2) continue;
+            if (s_z[i].hat_ungueltig && betrag == s_z[i].ungueltig) continue;   // Option x: Kennwert "kein Wert"
             if (!strcmp(s_z[i].name, "motor_laeuft")) {
                 if (!r) s_motor_seit_us = 0;
                 else if (!s_motor_seit_us) s_motor_seit_us = m->t_us ? m->t_us : 1;
@@ -302,7 +303,8 @@ static void anmelden(const tab_zeile_t *z)
                   z->name, z->art == 'b' ? "binary_sensor" : "sensor", z->name, z->name);
     if (z->einheit[0] && z->art == 's' && !z->texte[0]) {
         json_text(t, sizeof t, z->einheit);
-        n += snprintf(p + n, sizeof p - (size_t)n, ",\"unit_of_measurement\":%s,\"state_class\":\"measurement\"", t);
+        n += snprintf(p + n, sizeof p - (size_t)n, ",\"unit_of_measurement\":%s,\"state_class\":\"%s\"", t,
+                      z->zaehler ? "total_increasing" : "measurement");
     }
     if (z->klasse[0]) {
         json_text(t, sizeof t, z->klasse);

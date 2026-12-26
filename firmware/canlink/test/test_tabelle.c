@@ -108,11 +108,11 @@ static int selbsttest(void)
       if (kn != 1 || !t5[0].kurz) { printf("FEHLER Option k (%s)\n", f5); fehler++; } free(t5); }
     const char *kschlecht = "a;3D0;0;8;le;u;1;0;;s;;0;;k\n";
     { tab_zeile_t *t6; char f6[80]; if (tab_lesen(kschlecht, strlen(kschlecht), &t6, f6, sizeof f6) != -1) { printf("FEHLER k bei Art s\n"); fehler++; } free(t6); }
-    // Option mN ("an" erst, wenn der Motor N s laeuft): nur Art b
-    const char *mx = "motor_kontrollleuchte;3C7;49;1;le;u;1;0;;b;;0;Motor Kontrollleuchte;m5\n";
+    // Option mN ("an" erst, wenn der Motor N s laeuft): nur Laenge 1
+    const char *mx = "motor_kontrollleuchte;3C7;49;1;le;u;1;0;;s;;0;Motor Kontrollleuchte;t0=Nein/1=Ja,m5\n";
     { tab_zeile_t *t7; char f7[80] = ""; int mn = tab_lesen(mx, strlen(mx), &t7, f7, sizeof f7);
       if (mn != 1 || t7[0].motor_s != 5) { printf("FEHLER Option m (%s)\n", f7); fehler++; } free(t7); }
-    const char *mschlecht = "a;3D0;0;8;le;u;1;0;;s;;0;;m5\n";
+    const char *mschlecht = "a;3D0;0;8;le;u;1;0;;s;;0;;m5\n";   // Laenge 8
     { tab_zeile_t *t8; char f8[80]; if (tab_lesen(mschlecht, strlen(mschlecht), &t8, f8, sizeof f8) != -1) { printf("FEHLER m bei Art s\n"); fehler++; } free(t8); }
     // Option zR (Rohwert R bei Zuendung aus)
     const char *zx = "gurt_fahrer;520;40;2;le;u;1;0;;s;;0;Gurt Fahrer;t1=-/2=Nicht angelegt/3=Angelegt,z2\n";
@@ -120,6 +120,33 @@ static int selbsttest(void)
       if (zn != 1 || !t9[0].hat_ruhe || t9[0].ruhe != 2) { printf("FEHLER Option z (%s)\n", f9); fehler++; } free(t9); }
     const char *zschlecht = "a;3D0;0;8;le;u;1;0;;s;;0;;zx\n";
     { tab_zeile_t *t10; char f10[80]; if (tab_lesen(zschlecht, strlen(zschlecht), &t10, f10, sizeof f10) != -1) { printf("FEHLER z ohne Zahl\n"); fehler++; } free(t10); }
+    // Option c (Zaehler) und vB (Vorzeichen aus einem Bit der Nachricht): Lenkwinkel 3DA, Betrag ab Bit 43, Bit 42 = rechts
+    const char *vx = "km;6B2;8;20;le;u;1;0;km;s;distance;60;Kilometer;c\nwinkel;3DA;43;13;le;u;-0.1;0;°;s;;2;Winkel;v42\n";
+    { tab_zeile_t *t11; char f11[80] = ""; int vn = tab_lesen(vx, strlen(vx), &t11, f11, sizeof f11);
+      if (vn != 2 || !t11[1].zaehler || t11[1].hat_vz || !t11[0].hat_vz || t11[0].vz_bit != 42) { printf("FEHLER Option c/v (%s)\n", f11); fehler++; }
+      else {
+          char vb[32]; uint64_t vr;
+          uint8_t li[8] = {0, 0, 0, 0, 0, 0x28, 0x01, 0};      // Betrag 37 (3,7 Grad), Bit 42 = 0: links
+          uint8_t re[8] = {0, 0, 0, 0, 0, 0x2C, 0x01, 0};      // dasselbe mit Bit 42 = 1: rechts
+          uint8_t nu[8] = {0, 0, 0, 0, 0, 0x04, 0x00, 0};      // Betrag 0 mit Bit 42: keine zweite Null
+          if (!tab_roh(&t11[0], li, 8, &vr)) { printf("FEHLER v links lesen\n"); fehler++; }
+          tab_text(&t11[0], vr, vb, sizeof vb); if (strcmp(vb, "-3.7")) { printf("FEHLER v links %s\n", vb); fehler++; }
+          if (!tab_roh(&t11[0], re, 8, &vr)) { printf("FEHLER v rechts lesen\n"); fehler++; }
+          tab_text(&t11[0], vr, vb, sizeof vb); if (strcmp(vb, "3.7")) { printf("FEHLER v rechts %s\n", vb); fehler++; }
+          if (!tab_roh(&t11[0], nu, 8, &vr) || vr != 0) { printf("FEHLER v null\n"); fehler++; }
+          tab_text(&t11[0], vr, vb, sizeof vb); if (strcmp(vb, "0")) { printf("FEHLER v null %s\n", vb); fehler++; }
+          if (tab_roh(&t11[0], li, 5, &vr)) { printf("FEHLER v kurz\n"); fehler++; }
+      }
+      free(t11); }
+    const char *vschlecht = "a;3D0;0;8;le;u;1;0;;b;;0;;v3\n";
+    { tab_zeile_t *t12; char f12[80]; if (tab_lesen(vschlecht, strlen(vschlecht), &t12, f12, sizeof f12) != -1) { printf("FEHLER v bei Art b\n"); fehler++; } free(t12); }
+    // Texte bis 255 Byte: die laengste Zeile der Tabelle (Schloss letzter Ausloeser)
+    const char *lx = "a;593;48;6;le;u;1;0;;s;;0;A;t4=Funk/5=Funk Klappe/6=Kessy Fahrer/7=Kessy Beifahrer/8=Kessy hinten links/9=Kessy hinten rechts/10=Kessy Klappe/15=Wiederverriegelt/18=Anfahren/19=Griff innen/21=App/27=Knopf innen/34=Taste Klappe,h\n";
+    { tab_zeile_t *t13; char f13[80] = "", lb[32]; int ln2 = tab_lesen(lx, strlen(lx), &t13, f13, sizeof f13);
+      if (ln2 != 1) { printf("FEHLER lange Texte (%s)\n", f13); fehler++; }
+      else { tab_text(&t13[0], 34, lb, sizeof lb); if (strcmp(lb, "Taste Klappe")) { printf("FEHLER langer Text %s\n", lb); fehler++; }
+             tab_text(&t13[0], 9, lb, sizeof lb); if (strcmp(lb, "Kessy hinten rechts")) { printf("FEHLER langer Text %s\n", lb); fehler++; } }
+      free(t13); }
     // Suche
     const char *drei = "c;3D1;0;8;le;u;1;0;;s;;0;\na;101;0;8;le;u;1;0;;s;;0;\nb;17330110;0;8;le;u;1;0;;s;;0;\nd;3D1;8;8;le;u;1;0;;s;;0;\n";
     tab_zeile_t *t; char f[80];
